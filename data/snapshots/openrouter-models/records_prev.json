@@ -285,8 +285,8 @@
   "moonshotai/kimi-k3.1-pro": {
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.2403",
-   "completion_per_mtok": "8.4023"
+   "prompt_per_mtok": "0.253",
+   "completion_per_mtok": "8.8"
   },
   "moonshotai/kimi-k3.1-pro:batch": {
    "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
@@ -303,8 +303,8 @@
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.075",
-   "completion_per_mtok": "0.3"
+   "prompt_per_mtok": "0.15",
+   "completion_per_mtok": "0.6"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
@@ -811,8 +811,8 @@
   "tencent/hy4-preview": {
    "name": "Tencent: Hy4 preview",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.7506",
-   "completion_per_mtok": "2.2509"
+   "prompt_per_mtok": "0.834",
+   "completion_per_mtok": "2.501"
   },
   "~z-ai/glm-flash-latest": {
    "name": "Z.ai: GLM Flash Latest",
@@ -1195,8 +1195,8 @@
   "tencent/hy3": {
    "name": "Tencent: Hy3",
    "context_length": "262144",
-   "prompt_per_mtok": "0.0825",
-   "completion_per_mtok": "0.33"
+   "prompt_per_mtok": "0.132",
+   "completion_per_mtok": "0.528"
   },
   "anthropic/claude-sonnet-5": {
    "name": "Anthropic: Claude Sonnet 5",
@@ -1281,7 +1281,7 @@
    "name": "NVIDIA: Nemotron 3 Ultra",
    "context_length": "262144",
    "prompt_per_mtok": "0.5",
-   "completion_per_mtok": "2.2"
+   "completion_per_mtok": "2.15"
   },
   "nvidia/nemotron-3-ultra-550b-a55b:free": {
    "name": "NVIDIA: Nemotron 3 Ultra (free)",
@@ -1670,8 +1670,8 @@
   "qwen/qwen3.5-9b": {
    "name": "Qwen: Qwen3.5-9B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.077",
-   "completion_per_mtok": "0.113"
+   "prompt_per_mtok": "0.085",
+   "completion_per_mtok": "0.125"
   },
   "openai/gpt-5.4-pro": {
    "name": "OpenAI: GPT-5.4 Pro",
@@ -2248,8 +2248,8 @@
   "openai/gpt-oss-20b": {
    "name": "OpenAI: gpt-oss-20b",
    "context_length": "131072",
-   "prompt_per_mtok": "0.03",
-   "completion_per_mtok": "0.13"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.3"
   },
   "openai/gpt-oss-20b:batch": {
    "name": "OpenAI: gpt-oss-20b (batch)",
@@ -2329,12 +2329,6 @@
    "context_length": "262144",
    "prompt_per_mtok": "0.14",
    "completion_per_mtok": "0.8"
-  },
-  "moonshotai/kimi-k2": {
-   "name": "MoonshotAI: Kimi K2 0711",
-   "context_length": "131072",
-   "prompt_per_mtok": "0.57",
-   "completion_per_mtok": "2.3"
   },
   "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
    "name": "Venice: Uncensored",
