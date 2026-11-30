@@ -303,14 +303,14 @@
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.075",
-   "completion_per_mtok": "0.3"
+   "prompt_per_mtok": "0.15",
+   "completion_per_mtok": "0.6"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.6"
+   "prompt_per_mtok": "0.3",
+   "completion_per_mtok": "1.2"
   },
   "deepseek/deepseek-v4.1-flash-1017:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
@@ -811,8 +811,8 @@
   "tencent/hy4-preview": {
    "name": "Tencent: Hy4 preview",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.7506",
-   "completion_per_mtok": "2.2509"
+   "prompt_per_mtok": "0.834",
+   "completion_per_mtok": "2.501"
   },
   "~z-ai/glm-flash-latest": {
    "name": "Z.ai: GLM Flash Latest",
@@ -829,8 +829,8 @@
   "z-ai/glm-5.3-flash": {
    "name": "Z.ai: GLM 5.3 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.5"
+   "prompt_per_mtok": "0.0356",
+   "completion_per_mtok": "0.0815"
   },
   "z-ai/glm-5.3-flash:batch": {
    "name": "Z.ai: GLM 5.3 Flash (batch)",
@@ -865,8 +865,8 @@
   "~z-ai/glm-latest": {
    "name": "Z.ai: GLM Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0699",
-   "completion_per_mtok": "1.4"
+   "prompt_per_mtok": "0.0698",
+   "completion_per_mtok": "1.32"
   },
   "tencent/hy-mt2-7b": {
    "name": "Tencent: Hy-MT2-7B",
@@ -978,12 +978,6 @@
    "prompt_per_mtok": "0.24",
    "completion_per_mtok": "0.96"
   },
-  "inclusionai/ling-3.0-tiny": {
-   "name": "inclusionAI: Ling 3.0 Tiny",
-   "context_length": "262144",
-   "prompt_per_mtok": "0.015",
-   "completion_per_mtok": "0.045"
-  },
   "meta/muse-spark-1.2": {
    "name": "Meta: Muse Spark 1.2",
    "context_length": "1048576",
@@ -993,8 +987,8 @@
   "~deepseek/deepseek-v4-flash-latest": {
    "name": "DeepSeek: DeepSeek V4 Flash Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0453",
-   "completion_per_mtok": "0.136"
+   "prompt_per_mtok": "0.0456",
+   "completion_per_mtok": "0.27"
   },
   "deepseek/deepseek-v4-flash-0731": {
    "name": "DeepSeek: DeepSeek V4 Flash 0731",
@@ -1195,8 +1189,8 @@
   "tencent/hy3": {
    "name": "Tencent: Hy3",
    "context_length": "262144",
-   "prompt_per_mtok": "0.0825",
-   "completion_per_mtok": "0.33"
+   "prompt_per_mtok": "0.132",
+   "completion_per_mtok": "0.528"
   },
   "anthropic/claude-sonnet-5": {
    "name": "Anthropic: Claude Sonnet 5",
@@ -1241,12 +1235,6 @@
    "prompt_per_mtok": "0.007",
    "completion_per_mtok": "6.8"
   },
-  "z-ai/glm-5.2:batch": {
-   "name": "Z.ai: GLM 5.2 (batch)",
-   "context_length": "1048576",
-   "prompt_per_mtok": "0.322",
-   "completion_per_mtok": "0.989"
-  },
   "moonshotai/kimi-k2.7-code": {
    "name": "MoonshotAI: Kimi K2.7 Code",
    "context_length": "262144",
@@ -1270,12 +1258,6 @@
    "context_length": "1000000",
    "prompt_per_mtok": "5",
    "completion_per_mtok": "25"
-  },
-  "nvidia/nemotron-3.5-content-safety": {
-   "name": "NVIDIA: Nemotron 3.5 Content Safety",
-   "context_length": "131072",
-   "prompt_per_mtok": "0.2",
-   "completion_per_mtok": "0.2"
   },
   "nvidia/nemotron-3-ultra-550b-a55b": {
    "name": "NVIDIA: Nemotron 3 Ultra",
@@ -1496,7 +1478,7 @@
   "deepseek/deepseek-v4-pro": {
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.89",
+   "prompt_per_mtok": "0.8882",
    "completion_per_mtok": "1.5069"
   },
   "deepseek/deepseek-v4-flash": {
@@ -1544,8 +1526,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.0675",
-   "completion_per_mtok": "0.225"
+   "prompt_per_mtok": "0.09",
+   "completion_per_mtok": "0.3"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -1866,8 +1848,8 @@
   "z-ai/glm-4.7": {
    "name": "Z.ai: GLM 4.7",
    "context_length": "204800",
-   "prompt_per_mtok": "0.6",
-   "completion_per_mtok": "2.2"
+   "prompt_per_mtok": "0.4",
+   "completion_per_mtok": "1.75"
   },
   "google/gemini-3-flash-preview": {
    "name": "Google: Gemini 3 Flash Preview",
