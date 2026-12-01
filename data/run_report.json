@@ -1,24 +1,28 @@
 {
- "run_at": "2026-11-30T08:10:32Z",
+ "run_at": "2026-12-01T01:55:00Z",
  "results": [
   {
    "id": "anthropic-pricing",
    "ok": true,
-   "http_chars": 40424,
-   "changed": false
+   "http_chars": 41185,
+   "changed": true,
+   "changes": 8,
+   "announcements": 0
   },
   {
    "id": "anthropic-limits",
    "ok": true,
-   "http_chars": 28240,
-   "changed": false
+   "http_chars": 27784,
+   "changed": true,
+   "changes": 2,
+   "announcements": 0
   },
   {
    "id": "openrouter-models",
    "ok": true,
-   "http_chars": 917445,
+   "http_chars": 916973,
    "changed": true,
-   "changes": 9,
+   "changes": 22,
    "announcements": 0
   },
   {
@@ -30,13 +34,15 @@
   {
    "id": "mistral-models",
    "ok": true,
-   "http_chars": 1203632,
-   "changed": false
+   "http_chars": 1208182,
+   "changed": true,
+   "changes": 3,
+   "announcements": 0
   },
   {
    "id": "google-gemini-pricing",
    "ok": true,
-   "http_chars": 157008,
+   "http_chars": 157481,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -45,38 +51,46 @@
    "id": "github-copilot-plans",
    "ok": true,
    "http_chars": 1100573,
-   "changed": false
-  },
-  {
-   "id": "github-copilot-premium",
-   "ok": true,
-   "http_chars": 626558,
-   "changed": false
-  },
-  {
-   "id": "anthropic-changelog",
-   "ok": true,
-   "http_chars": 154611,
-   "changed": false
-  },
-  {
-   "id": "github-changelog-rss",
-   "ok": true,
-   "http_chars": 40793,
-   "changed": false
-  },
-  {
-   "id": "openai-news-rss",
-   "ok": true,
-   "http_chars": 868212,
    "changed": true,
    "changes": 0,
    "announcements": 0
   },
   {
+   "id": "github-copilot-premium",
+   "ok": true,
+   "http_chars": 626558,
+   "changed": true,
+   "changes": 0,
+   "announcements": 0
+  },
+  {
+   "id": "anthropic-changelog",
+   "ok": true,
+   "http_chars": 158738,
+   "changed": true,
+   "changes": 0,
+   "announcements": 2
+  },
+  {
+   "id": "github-changelog-rss",
+   "ok": true,
+   "http_chars": 43217,
+   "changed": true,
+   "changes": 0,
+   "announcements": 5
+  },
+  {
+   "id": "openai-news-rss",
+   "ok": true,
+   "http_chars": 870029,
+   "changed": true,
+   "changes": 0,
+   "announcements": 3
+  },
+  {
    "id": "gemini-release-notes",
    "ok": true,
-   "http_chars": 110331,
+   "http_chars": 110805,
    "changed": true,
    "changes": 0,
    "announcements": 0

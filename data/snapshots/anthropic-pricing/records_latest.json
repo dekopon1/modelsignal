@@ -119,7 +119,7 @@
    "Cache hits and refreshes": "$0.30 / MTok",
    "Output tokens": "$15 / MTok"
   },
-  "Claude Sonnet 4.5": {
+  "Claude Sonnet 4.5 (retired, except on Amazon Bedrock (bedrock-runtime))": {
    "Base input tokens": "$3 / MTok",
    "5m cache writes": "$3.75 / MTok",
    "1h cache writes": "$6 / MTok",
@@ -259,7 +259,7 @@
    "Input": "$8 USD / MTok",
    "Output": "$40 USD / MTok"
   },
-  "Claude Opus 5 / Claude Opus 4.8": {
+  "Claude Opus 5": {
    "Input": "$10 USD / MTok",
    "Output": "$50 USD / MTok"
   }
@@ -333,7 +333,7 @@
    "Batch input": "$1.50 / MTok",
    "Batch output": "$7.50 / MTok"
   },
-  "Claude Sonnet 4.5": {
+  "Claude Sonnet 4.5 (retired, except on Amazon Bedrock (bedrock-runtime))": {
    "Batch input": "$1.50 / MTok",
    "Batch output": "$7.50 / MTok"
   },
@@ -398,7 +398,7 @@
    "Tool use system prompt tokens: auto, none": "497 tokens",
    "Tool use system prompt tokens: any, tool": "589 tokens"
   },
-  "Claude Sonnet 4.5": {
+  "Claude Sonnet 4.5 (retired, except on Amazon Bedrock (bedrock-runtime))": {
    "Tool use system prompt tokens: auto, none": "496 tokens",
    "Tool use system prompt tokens: any, tool": "588 tokens"
   },

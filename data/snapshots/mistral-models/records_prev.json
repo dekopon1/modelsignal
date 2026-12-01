@@ -10,6 +10,13 @@
  "Time series models": {},
  "Other specialist": {},
  "Deprecated & retired models": {
+  "Codestral": {
+   "Version": "25.08",
+   "API": "codestral-2508codestral-latest",
+   "Deprecation": "Nov 30, 2026",
+   "Retirement": "Dec 31, 2026",
+   "Alternative": "-"
+  },
   "Mistral Large 3": {
    "Version": "25.12",
    "API": "mistral-large-2512",
@@ -227,13 +234,6 @@
    "Retirement": "Nov 30, 2025",
    "Alternative": "Mistral Small 4"
   },
-  "Codestral 25.01": {
-   "Version": "25.01",
-   "API": "codestral-2501",
-   "Deprecation": "Nov 6, 2025",
-   "Retirement": "Nov 30, 2025",
-   "Alternative": "Codestral 24.05"
-  },
   "Mistral Small 3.0": {
    "Version": "25.01",
    "API": "mistral-small-2501",
@@ -296,6 +296,13 @@
    "Deprecation": "Jun 6, 2025",
    "Retirement": "Jun 6, 2025",
    "Alternative": "Codestral 24.05"
+  },
+  "Codestral 24.05": {
+   "Version": "24.05",
+   "API": "codestral-2405",
+   "Deprecation": "Dec 2, 2024",
+   "Retirement": "Jun 16, 2025",
+   "Alternative": "Codestral"
   },
   "Mistral 7B 0.1": {
    "Version": "0.1",
@@ -383,6 +390,7 @@
  "GLM 5.3": {},
  "OCR 4.1": {},
  "Mistral Small 4": {},
+ "Clipstral": {},
  "Ministral 3 (14B)": {},
  "Ministral 3 (8B)": {},
  "Ministral 3 (3B)": {},
@@ -396,7 +404,6 @@
  "Voxtral Mini Transcribe Realtime 3": {},
  "Voxtral Small Transcribe 3": {},
  "Voxtral Small": {},
- "Codestral": {},
  "Codestral Embed": {},
  "Mistral Embed": {},
  "Mistral Moderation 2": {},
