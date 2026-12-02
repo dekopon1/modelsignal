@@ -443,7 +443,7 @@
    "Why it doesn’t apply": "Sessions are stateful and interactive. There is no batch mode."
   },
   "Cloud platform pricing": {
-   "Why it doesn’t apply": "Not available on partner-operated cloud platforms."
+   "Why it doesn’t apply": "Not available on partner-operated cloud platforms, except Amazon Bedrock. There, AWS bills sessions, and the Claude Managed Agents rates on this page don’t apply."
   }
  },
  "Session runtime": {

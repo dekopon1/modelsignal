@@ -1,52 +1,52 @@
 {
- "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps": {
+ "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/": {
+  "title": "Targeted organization model rules are closing down",
+  "date": "Tue, 01 Dec 2026 22:10:45 +0000",
+  "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12…\nThe post Targeted organization model rules are closing down appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/": {
+  "title": "Upcoming GitHub platform limits protect the customer experience",
+  "date": "Tue, 01 Dec 2026 21:10:28 +0000",
+  "summary": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf…\nThe post Upcoming GitHub platform limits protect the customer experience appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/": {
+  "title": "The GitHub command palette, rebuilt",
+  "date": "Tue, 01 Dec 2026 20:08:10 +0000",
+  "summary": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to…\nThe post The GitHub command palette, rebuilt appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/": {
   "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
   "date": "Mon, 30 Nov 2026 23:04:03 +0000",
-  "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app&#8217;s callback URL includes a fragment, remove it now&#8230;\nThe post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog."
+  "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…\nThe post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog."
  },
- "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026": {
+ "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/": {
   "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
   "date": "Mon, 30 Nov 2026 21:12:27 +0000",
-  "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).&#8230;\nThe post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog."
+  "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\nThe post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog."
  },
- "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains": {
+ "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/": {
   "title": "Automation and more in GitHub Copilot for JetBrains",
   "date": "Mon, 30 Nov 2026 19:59:59 +0000",
-  "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What&#8217;s new&#8230;\nThe post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog."
+  "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable.\nThe post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog."
  },
- "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes": {
+ "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/": {
   "title": "GitHub Code Quality enablement and disablement fixes",
   "date": "Mon, 30 Nov 2026 19:41:45 +0000",
-  "summary": "We&#8217;ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned&#8230;\nThe post GitHub Code Quality enablement and disablement fixes appeared first on The GitHub Blog."
+  "summary": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring cha…\nThe post GitHub Code Quality enablement and disablement fixes appeared first on The GitHub Blog."
  },
- "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages": {
+ "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/": {
   "title": "npm batch approval releases for staged packages",
   "date": "Mon, 30 Nov 2026 17:36:51 +0000",
-  "summary": "npm&#8217;s Staged Publishing Plans let package maintainers bundle multiple staged versions&#8212;up to one version per package&#8212;into a single grouped batch and release them together under one two-factor authentication (2FA) approval.&#8230;\nThe post npm batch approval releases for staged packages appeared first on The GitHub Blog."
+  "summary": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authenti…\nThe post npm batch approval releases for staged packages appeared first on The GitHub Blog."
  },
- "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization": {
+ "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/": {
   "title": "Copilot code review billing will default to the organization",
   "date": "Wed, 25 Nov 2026 22:18:03 +0000",
-  "summary": "If you haven&#8217;t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep&#8230;\nThe post Copilot code review billing will default to the organization appeared first on The GitHub Blog."
+  "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, sele…\nThe post Copilot code review billing will default to the organization appeared first on The GitHub Blog."
  },
- "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com": {
+ "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/": {
   "title": "More predictable notifications on GitHub.com",
   "date": "Tue, 24 Nov 2026 16:40:59 +0000",
-  "summary": "Starting December 1, 2026, we&#8217;re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of activity.&#8230;\nThe post More predictable notifications on GitHub.com appeared first on The GitHub Blog."
- },
- "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview": {
-  "title": "Issue statuses and repository boards are in public preview",
-  "date": "Mon, 23 Nov 2026 20:37:11 +0000",
-  "summary": "Open or closed doesn&#8217;t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what&#8217;s in flight&#8230;\nThe post Issue statuses and repository boards are in public preview appeared first on The GitHub Blog."
- },
- "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack": {
-  "title": "Secret scanning reduces false positives for Slack",
-  "date": "Mon, 23 Nov 2026 18:32:59 +0000",
-  "summary": "Secret scanning now reduces false-positive detections for Slack secrets. False positives reduced The following detector improvements reduce false-positive matches for supported secrets. Provider Secret type Improvement Slack slack_incoming_webhook_url Exclude URLs&#8230;\nThe post Secret scanning reduces false positives for Slack appeared first on The GitHub Blog."
- },
- "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats": {
-  "title": "Code coverage uploads now flag invalid report formats",
-  "date": "Mon, 23 Nov 2026 15:28:36 +0000",
-  "summary": "The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn&#8217;t in a supported format, the upload step fails and the&#8230;\nThe post Code coverage uploads now flag invalid report formats appeared first on The GitHub Blog."
+  "summary": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of…\nThe post More predictable notifications on GitHub.com appeared first on The GitHub Blog."
  }
 }
