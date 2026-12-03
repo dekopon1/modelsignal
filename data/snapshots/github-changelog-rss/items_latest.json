@@ -1,4 +1,24 @@
 {
+ "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/": {
+  "title": "Per-model token breakdown in the AI usage REST API",
+  "date": "Wed, 02 Dec 2026 18:22:05 +0000",
+  "summary": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts:\nThe post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/": {
+  "title": "Billing usage report API limited to the past 24 months",
+  "date": "Wed, 02 Dec 2026 16:31:54 +0000",
+  "summary": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the…\nThe post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/": {
+  "title": "Usage reports now include a user ID column",
+  "date": "Wed, 02 Dec 2026 16:07:21 +0000",
+  "summary": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us…\nThe post Usage reports now include a user ID column appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/": {
+  "title": "pull_request_target enforcement begins December 2",
+  "date": "Wed, 02 Dec 2026 13:44:10 +0000",
+  "summary": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al…\nThe post pull_request_target enforcement begins December 2 appeared first on The GitHub Blog."
+ },
  "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/": {
   "title": "Targeted organization model rules are closing down",
   "date": "Tue, 01 Dec 2026 22:10:45 +0000",
@@ -28,25 +48,5 @@
   "title": "Automation and more in GitHub Copilot for JetBrains",
   "date": "Mon, 30 Nov 2026 19:59:59 +0000",
   "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable.\nThe post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/": {
-  "title": "GitHub Code Quality enablement and disablement fixes",
-  "date": "Mon, 30 Nov 2026 19:41:45 +0000",
-  "summary": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring cha…\nThe post GitHub Code Quality enablement and disablement fixes appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/": {
-  "title": "npm batch approval releases for staged packages",
-  "date": "Mon, 30 Nov 2026 17:36:51 +0000",
-  "summary": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authenti…\nThe post npm batch approval releases for staged packages appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/": {
-  "title": "Copilot code review billing will default to the organization",
-  "date": "Wed, 25 Nov 2026 22:18:03 +0000",
-  "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, sele…\nThe post Copilot code review billing will default to the organization appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/": {
-  "title": "More predictable notifications on GitHub.com",
-  "date": "Tue, 24 Nov 2026 16:40:59 +0000",
-  "summary": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of…\nThe post More predictable notifications on GitHub.com appeared first on The GitHub Blog."
  }
 }

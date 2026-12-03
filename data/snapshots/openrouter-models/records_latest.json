@@ -1,5 +1,23 @@
 {
  "models": {
+  "~recursive/flint-latest:free": {
+   "name": "Recursive: Flint Latest (free)",
+   "context_length": "262144",
+   "prompt_per_mtok": "0",
+   "completion_per_mtok": "0"
+  },
+  "recursive/flint-v1.1:free": {
+   "name": "Recursive: Flint 1.1 (free)",
+   "context_length": "262144",
+   "prompt_per_mtok": "0",
+   "completion_per_mtok": "0"
+  },
+  "z-ai/glm-5.4": {
+   "name": "Z.ai: GLM 5.4",
+   "context_length": "1048576",
+   "prompt_per_mtok": "1.4",
+   "completion_per_mtok": "4.4"
+  },
   "amazon/ergo-1.0": {
    "name": "Amazon Ergo",
    "context_length": "1048576",
@@ -58,7 +76,7 @@
    "completion_per_mtok": "1"
   },
   "upstage/solar-mini-4-5": {
-   "name": "Upstage: Solar Mini 4.5 (Preview)",
+   "name": "Upstage: Solar Mini 4.5",
    "context_length": "524288",
    "prompt_per_mtok": "0.01",
    "completion_per_mtok": "0.04"
@@ -72,8 +90,8 @@
   "xiaomi/mimo-v2.6-flash-mopd": {
    "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.5",
-   "completion_per_mtok": "1"
+   "prompt_per_mtok": "0.25",
+   "completion_per_mtok": "0.5"
   },
   "thinkingmachines/inkling-2-mini": {
    "name": "Thinking Machines: Inkling 2 Mini",
@@ -166,12 +184,6 @@
    "context_length": "1000000",
    "prompt_per_mtok": "1.425",
    "completion_per_mtok": "4.275"
-  },
-  "inclusionai/ling-3.2-flash": {
-   "name": "inclusionAI: Ling 3.2 Flash",
-   "context_length": "1048576",
-   "prompt_per_mtok": "0.3",
-   "completion_per_mtok": "0.9"
   },
   "google/gemini-4-hydrogen": {
    "name": "Google: Gemini 4 Hydrogen",
@@ -297,6 +309,12 @@
    "prompt_per_mtok": "0.07",
    "completion_per_mtok": "0.5"
   },
+  "particle-ai/particle-1:free": {
+   "name": "Particle AI: Particle-1 (free)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0",
+   "completion_per_mtok": "0"
+  },
   "openai/gpt-6.1-terra-pro": {
    "name": "OpenAI: GPT-6.1 Terra Pro",
    "context_length": "1050000",
@@ -333,12 +351,6 @@
    "prompt_per_mtok": "0.372",
    "completion_per_mtok": "5.583"
   },
-  "recursive/flint-v1.0:free": {
-   "name": "Recursive: Flint (free)",
-   "context_length": "262144",
-   "prompt_per_mtok": "0",
-   "completion_per_mtok": "0"
-  },
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
@@ -356,6 +368,12 @@
    "context_length": "1048576",
    "prompt_per_mtok": "0.035",
    "completion_per_mtok": "0.149"
+  },
+  "deepseek/deepseek-v4.1-flash-1017:tee": {
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0.3",
+   "completion_per_mtok": "1.2"
   },
   "elorian/glimpse": {
    "name": "Elorian: Glimpse",
@@ -436,12 +454,6 @@
    "context_length": "1048576",
    "prompt_per_mtok": "4",
    "completion_per_mtok": "20"
-  },
-  "stepfun/step-5-preview": {
-   "name": "StepFun: Step 5 Preview",
-   "context_length": "262144",
-   "prompt_per_mtok": "1",
-   "completion_per_mtok": "2.7"
   },
   "anthropic/claude-haiku-5.5": {
    "name": "Anthropic: Claude Haiku 5.5",
@@ -544,12 +556,6 @@
    "context_length": "262144",
    "prompt_per_mtok": "3",
    "completion_per_mtok": "6"
-  },
-  "upstage/solar-mini4": {
-   "name": "Upstage: Solar Mini 4",
-   "context_length": "524288",
-   "prompt_per_mtok": "0.05",
-   "completion_per_mtok": "0.2"
   },
   "cohere/command-a-plus": {
    "name": "Cohere: Command A+",
@@ -668,7 +674,7 @@
   "~deepseek/deepseek-pro-latest": {
    "name": "DeepSeek: DeepSeek Pro Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0999",
+   "prompt_per_mtok": "0.2475",
    "completion_per_mtok": "4.4"
   },
   "~deepseek/deepseek-flash-latest": {
@@ -676,6 +682,12 @@
    "context_length": "1048576",
    "prompt_per_mtok": "0.02",
    "completion_per_mtok": "0.2"
+  },
+  "~deepseek/deepseek-flash-latest:tee": {
+   "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0.3",
+   "completion_per_mtok": "1.2"
   },
   "inference-net/schematron-v2-turbo": {
    "name": "Inference.net: Schematron V2 Turbo",
@@ -735,7 +747,7 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "context_length": "1048576",
    "prompt_per_mtok": "0.051",
-   "completion_per_mtok": "0.567"
+   "completion_per_mtok": "0.48"
   },
   "deepseek/deepseek-v4.1-flash:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash (batch)",
@@ -835,6 +847,12 @@
    "prompt_per_mtok": "0.0356",
    "completion_per_mtok": "0.0815"
   },
+  "~z-ai/glm-flash-latest:tee": {
+   "name": "Z.ai: GLM Flash Latest (TEE)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0.08",
+   "completion_per_mtok": "0.5"
+  },
   "qwen/qwen3.8-flash": {
    "name": "Qwen: Qwen3.8 Flash",
    "context_length": "1000000",
@@ -852,6 +870,12 @@
    "context_length": "1048576",
    "prompt_per_mtok": "0.023",
    "completion_per_mtok": "0.068"
+  },
+  "z-ai/glm-5.3-flash:tee": {
+   "name": "Z.ai: GLM 5.3 Flash (TEE)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0.08",
+   "completion_per_mtok": "0.5"
   },
   "meta/muse-spark-1.2-contributor": {
    "name": "Meta: Muse Spark 1.2 Contributor",
@@ -880,8 +904,8 @@
   "~z-ai/glm-latest": {
    "name": "Z.ai: GLM Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0698",
-   "completion_per_mtok": "1.32"
+   "prompt_per_mtok": "1.2",
+   "completion_per_mtok": "4"
   },
   "tencent/hy-mt2-7b": {
    "name": "Tencent: Hy-MT2-7B",
@@ -892,7 +916,7 @@
   "z-ai/glm-5.3": {
    "name": "Z.ai: GLM 5.3",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0699",
+   "prompt_per_mtok": "0.0697",
    "completion_per_mtok": "1.4"
   },
   "z-ai/glm-5.3:batch": {
@@ -942,8 +966,8 @@
   "deepseek/deepseek-v4-pro-0813": {
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.111",
-   "completion_per_mtok": "4.3"
+   "prompt_per_mtok": "0.2475",
+   "completion_per_mtok": "4.4"
   },
   "x-ai/grok-4.6": {
    "name": "SpaceXSI: Grok 4.6",
@@ -984,8 +1008,8 @@
   "meta/muse-glimmer-30b": {
    "name": "Meta: Muse Glimmer 30B",
    "context_length": "131072",
-   "prompt_per_mtok": "0.3",
-   "completion_per_mtok": "1.2"
+   "prompt_per_mtok": "0.25",
+   "completion_per_mtok": "1.1"
   },
   "meta/muse-glimmer-30b:batch": {
    "name": "Meta: Muse Glimmer 30B (batch)",
@@ -1008,8 +1032,8 @@
   "deepseek/deepseek-v4-flash-0731": {
    "name": "DeepSeek: DeepSeek V4 Flash 0731",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0456",
-   "completion_per_mtok": "0.27"
+   "prompt_per_mtok": "0.13",
+   "completion_per_mtok": "0.23"
   },
   "deepseek/deepseek-v4-flash-0731:batch": {
    "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
@@ -1457,8 +1481,8 @@
   "qwen/qwen3.6-35b-a3b": {
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.1",
-   "completion_per_mtok": "0.89"
+   "prompt_per_mtok": "0.107",
+   "completion_per_mtok": "0.804"
   },
   "qwen/qwen3.6-27b": {
    "name": "Qwen: Qwen3.6 27B",
@@ -1493,14 +1517,14 @@
   "deepseek/deepseek-v4-pro": {
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.7539",
-   "completion_per_mtok": "1.5099"
+   "prompt_per_mtok": "0.8882",
+   "completion_per_mtok": "1.5082"
   },
   "deepseek/deepseek-v4-flash": {
    "name": "DeepSeek: DeepSeek V4 Flash 0423",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.12",
-   "completion_per_mtok": "0.17"
+   "prompt_per_mtok": "0.09",
+   "completion_per_mtok": "0.18"
   },
   "openai/gpt-5.4-image-2": {
    "name": "OpenAI: GPT-5.4 Image 2",
@@ -1541,8 +1565,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.0765",
-   "completion_per_mtok": "0.255"
+   "prompt_per_mtok": "0.09",
+   "completion_per_mtok": "0.3"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -1667,8 +1691,8 @@
   "qwen/qwen3.5-9b": {
    "name": "Qwen: Qwen3.5-9B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.085",
-   "completion_per_mtok": "0.125"
+   "prompt_per_mtok": "0.083",
+   "completion_per_mtok": "0.122"
   },
   "openai/gpt-5.4-pro": {
    "name": "OpenAI: GPT-5.4 Pro",
@@ -1827,8 +1851,8 @@
   "moonshotai/kimi-k2.5": {
    "name": "MoonshotAI: Kimi K2.5",
    "context_length": "262144",
-   "prompt_per_mtok": "0.6",
-   "completion_per_mtok": "3"
+   "prompt_per_mtok": "0.5",
+   "completion_per_mtok": "2.5"
   },
   "writer/palmyra-x5": {
    "name": "Writer: Palmyra X5",
@@ -1862,7 +1886,7 @@
   },
   "z-ai/glm-4.7": {
    "name": "Z.ai: GLM 4.7",
-   "context_length": "204800",
+   "context_length": "202752",
    "prompt_per_mtok": "0.4",
    "completion_per_mtok": "1.75"
   },
@@ -2158,12 +2182,6 @@
    "prompt_per_mtok": "0.1",
    "completion_per_mtok": "1.1"
   },
-  "moonshotai/kimi-k2-0905": {
-   "name": "MoonshotAI: Kimi K2 0905",
-   "context_length": "262144",
-   "prompt_per_mtok": "0.6",
-   "completion_per_mtok": "2.5"
-  },
   "nousresearch/hermes-4-405b": {
    "name": "Nous: Hermes 4 405B",
    "context_length": "131072",
@@ -2374,7 +2392,7 @@
    "name": "DeepSeek: R1 0528",
    "context_length": "163840",
    "prompt_per_mtok": "0.5",
-   "completion_per_mtok": "2.18"
+   "completion_per_mtok": "2.15"
   },
   "meta-llama/llama-guard-4-12b": {
    "name": "Meta: Llama Guard 4 12B",
@@ -2412,12 +2430,6 @@
    "prompt_per_mtok": "1",
    "completion_per_mtok": "4"
   },
-  "openai/o4-mini:batch": {
-   "name": "OpenAI: o4 Mini (batch)",
-   "context_length": "200000",
-   "prompt_per_mtok": "0.55",
-   "completion_per_mtok": "2.2"
-  },
   "openai/gpt-4.1": {
    "name": "OpenAI: GPT-4.1",
    "context_length": "1047576",
@@ -2447,12 +2459,6 @@
    "context_length": "1047576",
    "prompt_per_mtok": "0.1",
    "completion_per_mtok": "0.4"
-  },
-  "openai/gpt-4.1-nano:batch": {
-   "name": "OpenAI: GPT-4.1 Nano (batch)",
-   "context_length": "1047576",
-   "prompt_per_mtok": "0.05",
-   "completion_per_mtok": "0.2"
   },
   "meta-llama/llama-4-maverick": {
    "name": "Meta: Llama 4 Maverick",
@@ -2555,12 +2561,6 @@
    "context_length": "1000000",
    "prompt_per_mtok": "0.26",
    "completion_per_mtok": "0.78"
-  },
-  "openai/o3-mini:batch": {
-   "name": "OpenAI: o3 Mini (batch)",
-   "context_length": "200000",
-   "prompt_per_mtok": "0.55",
-   "completion_per_mtok": "2.2"
   },
   "mistralai/mistral-small-24b-instruct-2501": {
    "name": "Mistral: Mistral Small 3",
@@ -2747,12 +2747,6 @@
    "context_length": "65536",
    "prompt_per_mtok": "2",
    "completion_per_mtok": "6"
-  },
-  "openai/gpt-4-turbo:batch": {
-   "name": "OpenAI: GPT-4 Turbo (batch)",
-   "context_length": "128000",
-   "prompt_per_mtok": "5",
-   "completion_per_mtok": "15"
   },
   "mistralai/mistral-large": {
    "name": "Mistral Large",
