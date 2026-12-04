@@ -1,26 +1,28 @@
 {
- "run_at": "2026-12-03T07:07:27Z",
+ "run_at": "2026-12-04T07:52:01Z",
  "results": [
   {
    "id": "anthropic-pricing",
    "ok": true,
-   "http_chars": 41474,
+   "http_chars": 41482,
    "changed": true,
-   "changes": 6,
+   "changes": 0,
    "announcements": 0
   },
   {
    "id": "anthropic-limits",
    "ok": true,
-   "http_chars": 27784,
-   "changed": false
+   "http_chars": 27866,
+   "changed": true,
+   "changes": 0,
+   "announcements": 0
   },
   {
    "id": "openrouter-models",
    "ok": true,
-   "http_chars": 908688,
+   "http_chars": 919385,
    "changed": true,
-   "changes": 35,
+   "changes": 25,
    "announcements": 0
   },
   {
@@ -32,7 +34,7 @@
   {
    "id": "mistral-models",
    "ok": true,
-   "http_chars": 1216777,
+   "http_chars": 1153364,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -40,7 +42,7 @@
   {
    "id": "google-gemini-pricing",
    "ok": true,
-   "http_chars": 151470,
+   "http_chars": 151808,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -64,31 +66,31 @@
   {
    "id": "anthropic-changelog",
    "ok": true,
-   "http_chars": 157505,
+   "http_chars": 158729,
    "changed": true,
    "changes": 0,
-   "announcements": 0
+   "announcements": 1
   },
   {
    "id": "github-changelog-rss",
    "ok": true,
-   "http_chars": 39114,
+   "http_chars": 43385,
    "changed": true,
    "changes": 0,
-   "announcements": 4
+   "announcements": 6
   },
   {
    "id": "openai-news-rss",
    "ok": true,
-   "http_chars": 875848,
+   "http_chars": 877583,
    "changed": true,
    "changes": 0,
-   "announcements": 7
+   "announcements": 3
   },
   {
    "id": "gemini-release-notes",
    "ok": true,
-   "http_chars": 116871,
+   "http_chars": 117787,
    "changed": true,
    "changes": 0,
    "announcements": 0

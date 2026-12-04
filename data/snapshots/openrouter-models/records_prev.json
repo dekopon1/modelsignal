@@ -1,5 +1,11 @@
 {
  "models": {
+  "minimax/minimax-m4": {
+   "name": "MiniMax: MiniMax M4",
+   "context_length": "1000000",
+   "prompt_per_mtok": "0.8",
+   "completion_per_mtok": "3.1"
+  },
   "~recursive/flint-latest:free": {
    "name": "Recursive: Flint Latest (free)",
    "context_length": "262144",
@@ -59,7 +65,7 @@
   },
   "stepfun/step-5": {
    "name": "StepFun: Step 5",
-   "context_length": "1000000",
+   "context_length": "1048576",
    "prompt_per_mtok": "1",
    "completion_per_mtok": "2.7"
   },
@@ -281,9 +287,9 @@
   },
   "ricursiveai/ripple-65b-preview": {
    "name": "Ricursive: Ripple 65B Preview",
-   "context_length": "1048576",
-   "prompt_per_mtok": "0.1",
-   "completion_per_mtok": "0.3"
+   "context_length": "131072",
+   "prompt_per_mtok": "0.2",
+   "completion_per_mtok": "0.6"
   },
   "tencent/hy4": {
    "name": "Tencent: Hy4",
@@ -384,7 +390,7 @@
   "reflection/beam-1.0-501b-a23b": {
    "name": "Reflection: Beam 1.0 501B A23B",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.25",
+   "prompt_per_mtok": "0.3",
    "completion_per_mtok": "1"
   },
   "prism-ml/ternary-bonsai-2-9b": {
@@ -482,8 +488,8 @@
   "inclusionai/ling-3.1-flash": {
    "name": "inclusionAI: Ling 3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.075",
-   "completion_per_mtok": "0.225"
+   "prompt_per_mtok": "0.3",
+   "completion_per_mtok": "0.9"
   },
   "openai/gpt-6.1-sol-pro": {
    "name": "OpenAI: GPT-6.1 Sol Pro",
@@ -674,7 +680,7 @@
   "~deepseek/deepseek-pro-latest": {
    "name": "DeepSeek: DeepSeek Pro Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.2475",
+   "prompt_per_mtok": "0.2892",
    "completion_per_mtok": "4.4"
   },
   "~deepseek/deepseek-flash-latest": {
@@ -746,7 +752,7 @@
   "deepseek/deepseek-v4.1-flash": {
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.051",
+   "prompt_per_mtok": "0.0505",
    "completion_per_mtok": "0.48"
   },
   "deepseek/deepseek-v4.1-flash:batch": {
@@ -966,7 +972,7 @@
   "deepseek/deepseek-v4-pro-0813": {
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.2475",
+   "prompt_per_mtok": "0.2892",
    "completion_per_mtok": "4.4"
   },
   "x-ai/grok-4.6": {
@@ -983,8 +989,8 @@
   },
   "nvidia/nemotron-3.5-lightning": {
    "name": "NVIDIA: Nemotron 3.5 Lightning",
-   "context_length": "1048576",
-   "prompt_per_mtok": "0.05",
+   "context_length": "262144",
+   "prompt_per_mtok": "0.06",
    "completion_per_mtok": "0.16"
   },
   "nvidia/nemotron-3.5-lightning:free": {
@@ -996,8 +1002,8 @@
   "sakana/sakana-namazu": {
    "name": "Sakana: Sakana Namazu",
    "context_length": "262144",
-   "prompt_per_mtok": "0.95",
-   "completion_per_mtok": "4"
+   "prompt_per_mtok": "1.9",
+   "completion_per_mtok": "6"
   },
   "upstage/solar-pro4": {
    "name": "Upstage: Solar Pro 4",
@@ -1008,8 +1014,8 @@
   "meta/muse-glimmer-30b": {
    "name": "Meta: Muse Glimmer 30B",
    "context_length": "131072",
-   "prompt_per_mtok": "0.25",
-   "completion_per_mtok": "1.1"
+   "prompt_per_mtok": "0.3",
+   "completion_per_mtok": "1.2"
   },
   "meta/muse-glimmer-30b:batch": {
    "name": "Meta: Muse Glimmer 30B (batch)",
@@ -1032,8 +1038,8 @@
   "deepseek/deepseek-v4-flash-0731": {
    "name": "DeepSeek: DeepSeek V4 Flash 0731",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.13",
-   "completion_per_mtok": "0.23"
+   "prompt_per_mtok": "0.0458",
+   "completion_per_mtok": "0.27"
   },
   "deepseek/deepseek-v4-flash-0731:batch": {
    "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
@@ -1481,8 +1487,8 @@
   "qwen/qwen3.6-35b-a3b": {
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.107",
-   "completion_per_mtok": "0.804"
+   "prompt_per_mtok": "0.116",
+   "completion_per_mtok": "0.867"
   },
   "qwen/qwen3.6-27b": {
    "name": "Qwen: Qwen3.6 27B",
@@ -1517,8 +1523,8 @@
   "deepseek/deepseek-v4-pro": {
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.8882",
-   "completion_per_mtok": "1.5082"
+   "prompt_per_mtok": "0.89",
+   "completion_per_mtok": "1.5069"
   },
   "deepseek/deepseek-v4-flash": {
    "name": "DeepSeek: DeepSeek V4 Flash 0423",
@@ -1691,8 +1697,8 @@
   "qwen/qwen3.5-9b": {
    "name": "Qwen: Qwen3.5-9B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.083",
-   "completion_per_mtok": "0.122"
+   "prompt_per_mtok": "0.085",
+   "completion_per_mtok": "0.125"
   },
   "openai/gpt-5.4-pro": {
    "name": "OpenAI: GPT-5.4 Pro",
@@ -2338,12 +2344,6 @@
    "context_length": "128000",
    "prompt_per_mtok": "0.2",
    "completion_per_mtok": "0.9"
-  },
-  "tngtech/deepseek-r1t2-chimera": {
-   "name": "TNG: DeepSeek R1T2 Chimera",
-   "context_length": "131072",
-   "prompt_per_mtok": "1",
-   "completion_per_mtok": "2.625"
   },
   "morph/morph-v3-large": {
    "name": "Morph: Morph V3 Large",

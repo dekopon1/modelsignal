@@ -1,4 +1,19 @@
 {
+ "https://openai.com/index/how-we-measure-alignment": {
+  "title": "How we measure alignment",
+  "date": "Thu, 03 Dec 2026 12:00:00 GMT",
+  "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+ },
+ "https://openai.com/business/customer-stories/intuit": {
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "date": "Thu, 03 Dec 2026 14:00:00 GMT",
+  "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+ },
+ "https://openai.com/business/customer-stories/pillsbury": {
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "date": "Thu, 03 Dec 2026 08:00:00 GMT",
+  "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+ },
  "https://openai.com/index/the-demand-for-frontier-intelligence": {
   "title": "The demand for frontier intelligence",
   "date": "Wed, 02 Dec 2026 20:00:00 GMT",
@@ -64,15 +79,15 @@
   "date": "Tue, 24 Nov 2026 11:00:00 GMT",
   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
  },
- "https://openai.com/business/customer-stories/ifood": {
-  "title": "How iFood scales coding agents across 15,000 repositories",
-  "date": "Tue, 24 Nov 2026 00:00:00 GMT",
-  "summary": ""
- },
  "https://openai.com/business/customer-stories/clay-plugins-openai": {
   "title": "Clay helps sales teams win with Codex and ChatGPT",
   "date": "Tue, 24 Nov 2026 00:00:00 GMT",
   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+ },
+ "https://openai.com/business/customer-stories/ifood": {
+  "title": "How iFood scales coding agents across 15,000 repositories",
+  "date": "Tue, 24 Nov 2026 00:00:00 GMT",
+  "summary": ""
  },
  "https://openai.com/business/customer-stories/intentful-dots": {
   "title": "How Intentful uses dots to make more time for growth",
@@ -119,25 +134,25 @@
   "date": "Thu, 19 Nov 2026 08:00:00 GMT",
   "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast."
  },
- "https://openai.com/business/learn/deploying-daybreak-red": {
-  "title": "Deploying Daybreak Red",
-  "date": "Thu, 19 Nov 2026 00:00:00 GMT",
-  "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring."
- },
- "https://openai.com/business/learn/pr-scans-demo": {
-  "title": "See PR scans in action",
-  "date": "Thu, 19 Nov 2026 00:00:00 GMT",
-  "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
- },
  "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
   "title": "Get started with Daybreak Blue",
   "date": "Thu, 19 Nov 2026 00:00:00 GMT",
   "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started."
  },
+ "https://openai.com/business/learn/deploying-daybreak-red": {
+  "title": "Deploying Daybreak Red",
+  "date": "Thu, 19 Nov 2026 00:00:00 GMT",
+  "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring."
+ },
  "https://openai.com/business/learn/codex-security-plugin-demo": {
   "title": "Explore the Codex Security Plugin",
   "date": "Thu, 19 Nov 2026 00:00:00 GMT",
   "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording."
+ },
+ "https://openai.com/business/learn/pr-scans-demo": {
+  "title": "See PR scans in action",
+  "date": "Thu, 19 Nov 2026 00:00:00 GMT",
+  "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
  },
  "https://openai.com/index/the-silent-consensus": {
   "title": "The Silent Consensus",
@@ -164,15 +179,15 @@
   "date": "Wed, 18 Nov 2026 06:00:00 GMT",
   "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
  },
- "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
-  "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-  "date": "Wed, 18 Nov 2026 00:00:00 GMT",
-  "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
- },
  "https://openai.com/index/advancing-chip-design-with-our-models": {
   "title": "Advancing chip design with OpenAI models",
   "date": "Wed, 18 Nov 2026 00:00:00 GMT",
   "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
+ },
+ "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
+  "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+  "date": "Wed, 18 Nov 2026 00:00:00 GMT",
+  "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
  },
  "https://openai.com/index/introducing-gpt-6-2-astra-sol": {
   "title": "Introducing GPT-6.2 Astra and Sol",
@@ -479,15 +494,15 @@
   "date": "Mon, 02 Nov 2026 09:00:00 GMT",
   "summary": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork."
  },
- "https://openai.com/index/qodo-codex-plugin": {
-  "title": "Qodo builds context into AI code review with Codex",
-  "date": "Mon, 02 Nov 2026 00:00:00 GMT",
-  "summary": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request."
- },
  "https://openai.com/index/dan-driscoll-joins-openai": {
   "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
   "date": "Mon, 02 Nov 2026 00:00:00 GMT",
   "summary": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies."
+ },
+ "https://openai.com/index/qodo-codex-plugin": {
+  "title": "Qodo builds context into AI code review with Codex",
+  "date": "Mon, 02 Nov 2026 00:00:00 GMT",
+  "summary": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request."
  },
  "https://openai.com/index/helping-websites-express-ai-training-preferences": {
   "title": "Making it easier for websites to express AI training preferences",
@@ -709,15 +724,15 @@
   "date": "Fri, 16 Oct 2026 00:00:00 GMT",
   "summary": "See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to reorganize work and build AI-native mobility experiences."
  },
- "https://openai.com/index/benefit-street-partners": {
-  "title": "Benefit Street Partners answers questions faster with Codex",
-  "date": "Fri, 16 Oct 2026 00:00:00 GMT",
-  "summary": "Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups."
- },
  "https://openai.com/index/stack-overflow-chatgpt-plugin": {
   "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
   "date": "Fri, 16 Oct 2026 00:00:00 GMT",
   "summary": "Two engineers shipped Stack Overflow for Agents in a few weeks with Codex, and its ChatGPT plugin helped drive up to 10× growth in agent creation."
+ },
+ "https://openai.com/index/benefit-street-partners": {
+  "title": "Benefit Street Partners answers questions faster with Codex",
+  "date": "Fri, 16 Oct 2026 00:00:00 GMT",
+  "summary": "Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups."
  },
  "https://openai.com/index/introducing-the-rosalind-academic-plan": {
   "title": "Bringing GPT-Rosalind to academic research labs",
@@ -764,15 +779,15 @@
   "date": "Tue, 13 Oct 2026 12:00:00 GMT",
   "summary": "Higgsfield brings creators longer videos with GPT-6 Astra, precise visuals with GPT-Image-2.5, and a path to voice filmmaking with GPT-Live."
  },
- "https://openai.com/index/asana-browser-agent": {
-  "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
-  "date": "Fri, 09 Oct 2026 07:00:00 GMT",
-  "summary": "Using GPT-6 Astra in Codex, Asana made its browser agent 76x cheaper and 5x faster in tests to offer customers more capable models."
- },
  "https://openai.com/index/sophos": {
   "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
   "date": "Fri, 09 Oct 2026 07:00:00 GMT",
   "summary": "Discover how Sophos uses OpenAI’s Daybreak to cut cyber-threat investigation time by 96% and automate 52% of MDR cases while preserving human oversight."
+ },
+ "https://openai.com/index/asana-browser-agent": {
+  "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
+  "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+  "summary": "Using GPT-6 Astra in Codex, Asana made its browser agent 76x cheaper and 5x faster in tests to offer customers more capable models."
  },
  "https://openai.com/index/oracle": {
   "title": "How Oracle turns days of work into minutes with ChatGPT and Codex",
@@ -889,15 +904,15 @@
   "date": "Tue, 29 Sep 2026 00:00:00 GMT",
   "summary": "Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward."
  },
- "https://openai.com/index/towards-safety-cases-for-frontier-ai-training": {
-  "title": "Towards safety cases for frontier AI training",
-  "date": "Mon, 28 Sep 2026 19:00:00 GMT",
-  "summary": "Our early guidelines for safety cases in frontier AI training cover technical safeguards, operational practices, and investigating misalignment incidents"
- },
  "https://openai.com/index/how-we-will-do-better-for-australia": {
   "title": "How we will do better for Australia",
   "date": "Mon, 28 Sep 2026 19:00:00 GMT",
   "summary": "OpenAI apologises for incidents involving Australian government websites and outlines stronger safeguards and support to strengthen Australia’s cyber defences."
+ },
+ "https://openai.com/index/towards-safety-cases-for-frontier-ai-training": {
+  "title": "Towards safety cases for frontier AI training",
+  "date": "Mon, 28 Sep 2026 19:00:00 GMT",
+  "summary": "Our early guidelines for safety cases in frontier AI training cover technical safeguards, operational practices, and investigating misalignment incidents"
  },
  "https://openai.com/index/lenfest-ai-collaborative-expansion": {
   "title": "The Lenfest Institute grows landmark program with expanded OpenAI support",
@@ -1109,15 +1124,15 @@
   "date": "Thu, 10 Sep 2026 07:00:00 GMT",
   "summary": "OpenAI and GSA will offer eligible federal, state, local, and tribal governments $0 license fees, 50% off usage, and expanded cyber defense support."
  },
- "https://openai.com/index/introducing-the-agents-api": {
-  "title": "Introducing the Agents API",
-  "date": "Thu, 10 Sep 2026 00:00:00 GMT",
-  "summary": "Build and launch cloud agents with the Agents API, a managed service powered by the Codex harness for orchestration, long-running sessions, and tool use."
- },
  "https://openai.com/index/introducing-gpt-live-1-in-the-api": {
   "title": "Build more natural voice experiences with GPT‑Live‑1 in the API",
   "date": "Thu, 10 Sep 2026 00:00:00 GMT",
   "summary": "GPT‑Live‑1 brings natural, full-duplex voice conversations to the API, with stronger instruction following, custom voices, and telephony support."
+ },
+ "https://openai.com/index/introducing-the-agents-api": {
+  "title": "Introducing the Agents API",
+  "date": "Thu, 10 Sep 2026 00:00:00 GMT",
+  "summary": "Build and launch cloud agents with the Agents API, a managed service powered by the Codex harness for orchestration, long-running sessions, and tool use."
  },
  "https://openai.com/index/ai-policy-window": {
   "title": "The AI policy window is open. We need to act.",
@@ -1269,15 +1284,15 @@
   "date": "Thu, 27 Aug 2026 03:00:00 GMT",
   "summary": "OpenAI is expanding its presence in Brazil, deepening engagement with developers, businesses, and communities to support AI adoption across the country."
  },
- "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts": {
-  "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
-  "date": "Wed, 26 Aug 2026 10:00:00 GMT",
-  "summary": "ChatGPT for Teachers is expanding to 55 U.S. school systems, bringing secure AI tools, training, and support to over 100,000 more educators and staff."
- },
  "https://openai.com/index/learning-never-stops": {
   "title": "Learning never stops: How AI makes learning continuous",
   "date": "Wed, 26 Aug 2026 10:00:00 GMT",
   "summary": "OpenAI’s new report explores how students and educators use ChatGPT to make learning more continuous, with support that extends beyond the classroom."
+ },
+ "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts": {
+  "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
+  "date": "Wed, 26 Aug 2026 10:00:00 GMT",
+  "summary": "ChatGPT for Teachers is expanding to 55 U.S. school systems, bringing secure AI tools, training, and support to over 100,000 more educators and staff."
  },
  "https://openai.com/index/hugging-face-incident-and-the-road-ahead": {
   "title": "The Hugging Face incident and the road ahead",
@@ -1409,15 +1424,15 @@
   "date": "Wed, 12 Aug 2026 00:00:00 GMT",
   "summary": "See how RingCentral uses ChatGPT Work and Codex to accelerate AI product development and centralize operational intelligence across engineering and operations."
  },
- "https://openai.com/index/testing-ads-in-chatgpt": {
-  "title": "Testing ads in ChatGPT",
-  "date": "Tue, 11 Aug 2026 10:00:00 GMT",
-  "summary": "OpenAI begins testing ads in ChatGPT to support free access, with clear labeling, answer independence, strong privacy protections, and user control."
- },
  "https://openai.com/index/daybreak-models-are-now-available-on-aws": {
   "title": "Daybreak models are now available on AWS",
   "date": "Tue, 11 Aug 2026 10:00:00 GMT",
   "summary": "OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows."
+ },
+ "https://openai.com/index/testing-ads-in-chatgpt": {
+  "title": "Testing ads in ChatGPT",
+  "date": "Tue, 11 Aug 2026 10:00:00 GMT",
+  "summary": "OpenAI begins testing ads in ChatGPT to support free access, with clear labeling, answer independence, strong privacy protections, and user control."
  },
  "https://openai.com/index/responsible-ai-infrastructure-texas": {
   "title": "OpenAI’s letter to Governor Abbott on responsible AI infrastructure in Texas",
@@ -1483,20 +1498,5 @@
   "title": "From asking to doing: How the world is putting ChatGPT to work",
   "date": "Thu, 06 Aug 2026 00:00:00 GMT",
   "summary": "New OpenAI Signals data shows how people use ChatGPT worldwide, with country-level insights on adoption, usage trends, and evolving behavior."
- },
- "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models": {
-  "title": "Third-party cyber evaluations involving OpenAI models",
-  "date": "Tue, 04 Aug 2026 19:00:00 GMT",
-  "summary": "OpenAI explains recent third-party cybersecurity evaluation incidents and outlines new safeguards to strengthen AI model testing and evaluation."
- },
- "https://openai.com/index/learn-teach-chatgpt-work-codex": {
-  "title": "New ways to learn and teach with ChatGPT Work and Codex",
-  "date": "Tue, 04 Aug 2026 00:00:00 GMT",
-  "summary": "Explore new education plugins for ChatGPT Work and Codex that help K–12 teachers, college educators, and students learn, teach, research, and build."
- },
- "https://openai.com/index/apple-is-getting-this-wrong": {
-  "title": "Apple is getting this wrong",
-  "date": "Mon, 03 Aug 2026 22:00:00 GMT",
-  "summary": "OpenAI addresses Apple’s baseless lawsuit, corrects claims about its employees, and shares messages documenting what happened."
  }
 }
