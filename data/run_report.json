@@ -1,28 +1,24 @@
 {
- "run_at": "2026-12-04T07:52:01Z",
+ "run_at": "2026-12-04T20:45:21Z",
  "results": [
   {
    "id": "anthropic-pricing",
    "ok": true,
    "http_chars": 41482,
-   "changed": true,
-   "changes": 0,
-   "announcements": 0
+   "changed": false
   },
   {
    "id": "anthropic-limits",
    "ok": true,
    "http_chars": 27866,
-   "changed": true,
-   "changes": 0,
-   "announcements": 0
+   "changed": false
   },
   {
    "id": "openrouter-models",
    "ok": true,
-   "http_chars": 919385,
+   "http_chars": 929151,
    "changed": true,
-   "changes": 25,
+   "changes": 16,
    "announcements": 0
   },
   {
@@ -35,14 +31,12 @@
    "id": "mistral-models",
    "ok": true,
    "http_chars": 1153364,
-   "changed": true,
-   "changes": 0,
-   "announcements": 0
+   "changed": false
   },
   {
    "id": "google-gemini-pricing",
    "ok": true,
-   "http_chars": 151808,
+   "http_chars": 151769,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -50,7 +44,7 @@
   {
    "id": "github-copilot-plans",
    "ok": true,
-   "http_chars": 1093269,
+   "http_chars": 1094791,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -58,7 +52,7 @@
   {
    "id": "github-copilot-premium",
    "ok": true,
-   "http_chars": 626558,
+   "http_chars": 628080,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -66,7 +60,7 @@
   {
    "id": "anthropic-changelog",
    "ok": true,
-   "http_chars": 158729,
+   "http_chars": 159025,
    "changed": true,
    "changes": 0,
    "announcements": 1
@@ -74,23 +68,23 @@
   {
    "id": "github-changelog-rss",
    "ok": true,
-   "http_chars": 43385,
+   "http_chars": 46799,
    "changed": true,
    "changes": 0,
-   "announcements": 6
+   "announcements": 2
   },
   {
    "id": "openai-news-rss",
    "ok": true,
-   "http_chars": 877583,
+   "http_chars": 878187,
    "changed": true,
    "changes": 0,
-   "announcements": 3
+   "announcements": 1
   },
   {
    "id": "gemini-release-notes",
    "ok": true,
-   "http_chars": 117787,
+   "http_chars": 118422,
    "changed": true,
    "changes": 0,
    "announcements": 0

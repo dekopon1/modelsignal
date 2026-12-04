@@ -1,4 +1,14 @@
 {
+ "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/": {
+  "title": "Repository code coverage view is now in public preview",
+  "date": "Fri, 04 Dec 2026 18:06:45 +0000",
+  "summary": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor…\nThe post Repository code coverage view is now in public preview appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/": {
+  "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+  "date": "Fri, 04 Dec 2026 09:57:29 +0000",
+  "summary": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec…\nThe post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog."
+ },
  "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/": {
   "title": "GitHub Copilot server-to-server authentication is now generally available",
   "date": "Fri, 04 Dec 2026 01:29:34 +0000",
@@ -38,15 +48,5 @@
   "title": "Billing usage report API limited to the past 24 months",
   "date": "Wed, 02 Dec 2026 16:31:54 +0000",
   "summary": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the…\nThe post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/": {
-  "title": "Usage reports now include a user ID column",
-  "date": "Wed, 02 Dec 2026 16:07:21 +0000",
-  "summary": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us…\nThe post Usage reports now include a user ID column appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/": {
-  "title": "pull_request_target enforcement begins December 2",
-  "date": "Wed, 02 Dec 2026 13:44:10 +0000",
-  "summary": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al…\nThe post pull_request_target enforcement begins December 2 appeared first on The GitHub Blog."
  }
 }
