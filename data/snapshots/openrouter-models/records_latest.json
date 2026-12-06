@@ -396,8 +396,8 @@
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.6"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.3"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
@@ -880,8 +880,8 @@
   "tencent/hy4-preview": {
    "name": "Tencent: Hy4 preview",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.834",
-   "completion_per_mtok": "2.501"
+   "prompt_per_mtok": "0.7506",
+   "completion_per_mtok": "2.2509"
   },
   "~z-ai/glm-flash-latest": {
    "name": "Z.ai: GLM Flash Latest",
@@ -904,8 +904,8 @@
   "z-ai/glm-5.3-flash": {
    "name": "Z.ai: GLM 5.3 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.5"
+   "prompt_per_mtok": "0.0356",
+   "completion_per_mtok": "0.0815"
   },
   "z-ai/glm-5.3-flash:batch": {
    "name": "Z.ai: GLM 5.3 Flash (batch)",
@@ -1270,8 +1270,8 @@
   "tencent/hy3": {
    "name": "Tencent: Hy3",
    "context_length": "262144",
-   "prompt_per_mtok": "0.132",
-   "completion_per_mtok": "0.528"
+   "prompt_per_mtok": "0.0825",
+   "completion_per_mtok": "0.33"
   },
   "anthropic/claude-sonnet-5": {
    "name": "Anthropic: Claude Sonnet 5",
@@ -1523,8 +1523,8 @@
   "qwen/qwen3.6-35b-a3b": {
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.12",
-   "completion_per_mtok": "0.9"
+   "prompt_per_mtok": "0.119",
+   "completion_per_mtok": "0.894"
   },
   "qwen/qwen3.6-27b": {
    "name": "Qwen: Qwen3.6 27B",
@@ -2613,8 +2613,8 @@
   "deepseek/deepseek-chat": {
    "name": "DeepSeek: DeepSeek V3",
    "context_length": "163840",
-   "prompt_per_mtok": "0.32",
-   "completion_per_mtok": "0.89"
+   "prompt_per_mtok": "0.2574",
+   "completion_per_mtok": "1.0287"
   },
   "cohere/command-r7b-12-2024": {
    "name": "Cohere: Command R7B (12-2024)",
