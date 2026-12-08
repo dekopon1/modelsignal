@@ -12,6 +12,12 @@
    "prompt_per_mtok": "0.06",
    "completion_per_mtok": "0.36"
   },
+  "qwen/qwen4-35b-a3b:tee": {
+   "name": "Qwen: Qwen4 35B A3B (TEE)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0.039",
+   "completion_per_mtok": "0.29"
+  },
   "minimax/minimax-m4": {
    "name": "MiniMax: MiniMax M4",
    "context_length": "1000000",
@@ -84,8 +90,8 @@
   "inclusionai/lingsante-3.1-air-vl": {
    "name": "inclusionAI: LingSante 3.1 Air VL",
    "context_length": "131072",
-   "prompt_per_mtok": "0.06",
-   "completion_per_mtok": "0.18"
+   "prompt_per_mtok": "0.12",
+   "completion_per_mtok": "0.36"
   },
   "inclusionai/ling-3.2-air": {
    "name": "inclusionAI: Ling 3.2 Air",
@@ -108,14 +114,20 @@
   "xiaomi/mimo-v2.6-flash-mopd": {
    "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.25",
-   "completion_per_mtok": "0.5"
+   "prompt_per_mtok": "0.5",
+   "completion_per_mtok": "1"
   },
   "thinkingmachines/inkling-2-mini": {
    "name": "Thinking Machines: Inkling 2 Mini",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.06",
-   "completion_per_mtok": "0.24"
+   "prompt_per_mtok": "0.0248",
+   "completion_per_mtok": "0.099"
+  },
+  "thinkingmachines/inkling-2-mini:tee": {
+   "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+   "context_length": "262144",
+   "prompt_per_mtok": "0.025",
+   "completion_per_mtok": "0.1"
   },
   "radixark/daisyrose-27b": {
    "name": "RadixArk: DaisyRose 27B",
@@ -202,6 +214,12 @@
    "context_length": "1000000",
    "prompt_per_mtok": "1.425",
    "completion_per_mtok": "4.275"
+  },
+  "inclusionai/ling-3.2-flash": {
+   "name": "inclusionAI: Ling 3.2 Flash",
+   "context_length": "262144",
+   "prompt_per_mtok": "0.3",
+   "completion_per_mtok": "0.9"
   },
   "google/gemini-4-hydrogen": {
    "name": "Google: Gemini 4 Hydrogen",
@@ -886,8 +904,8 @@
   "~z-ai/glm-flash-latest": {
    "name": "Z.ai: GLM Flash Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0356",
-   "completion_per_mtok": "0.0815"
+   "prompt_per_mtok": "0.0399",
+   "completion_per_mtok": "0.0784"
   },
   "~z-ai/glm-flash-latest:tee": {
    "name": "Z.ai: GLM Flash Latest (TEE)",
@@ -904,8 +922,8 @@
   "z-ai/glm-5.3-flash": {
    "name": "Z.ai: GLM 5.3 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0356",
-   "completion_per_mtok": "0.0815"
+   "prompt_per_mtok": "0.0399",
+   "completion_per_mtok": "0.0784"
   },
   "z-ai/glm-5.3-flash:batch": {
    "name": "Z.ai: GLM 5.3 Flash (batch)",
@@ -1025,7 +1043,7 @@
   },
   "nvidia/nemotron-3.5-lightning": {
    "name": "NVIDIA: Nemotron 3.5 Lightning",
-   "context_length": "262144",
+   "context_length": "1048576",
    "prompt_per_mtok": "0.06",
    "completion_per_mtok": "0.16"
   },
@@ -1316,6 +1334,12 @@
    "prompt_per_mtok": "0.007",
    "completion_per_mtok": "5.8"
   },
+  "z-ai/glm-5.2:tee": {
+   "name": "Z.ai: GLM 5.2 (TEE)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0.55",
+   "completion_per_mtok": "1.75"
+  },
   "moonshotai/kimi-k2.7-code": {
    "name": "MoonshotAI: Kimi K2.7 Code",
    "context_length": "262144",
@@ -1343,8 +1367,8 @@
   "nvidia/nemotron-3-ultra-550b-a55b": {
    "name": "NVIDIA: Nemotron 3 Ultra",
    "context_length": "262144",
-   "prompt_per_mtok": "0.5",
-   "completion_per_mtok": "2.15"
+   "prompt_per_mtok": "0.25",
+   "completion_per_mtok": "2"
   },
   "nvidia/nemotron-3-ultra-550b-a55b:free": {
    "name": "NVIDIA: Nemotron 3 Ultra (free)",
@@ -1530,7 +1554,7 @@
    "name": "Qwen: Qwen3.6 27B",
    "context_length": "262144",
    "prompt_per_mtok": "0.25",
-   "completion_per_mtok": "2"
+   "completion_per_mtok": "2.43"
   },
   "openai/gpt-5.5-pro": {
    "name": "OpenAI: GPT-5.5 Pro",
@@ -1604,17 +1628,29 @@
    "prompt_per_mtok": "1.4",
    "completion_per_mtok": "4.4"
   },
+  "z-ai/glm-5.1:tee": {
+   "name": "Z.ai: GLM 5.1 (TEE)",
+   "context_length": "202752",
+   "prompt_per_mtok": "0.85",
+   "completion_per_mtok": "2.75"
+  },
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.09",
-   "completion_per_mtok": "0.3"
+   "prompt_per_mtok": "0.0445",
+   "completion_per_mtok": "0.1633"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
    "context_length": "262144",
    "prompt_per_mtok": "0",
    "completion_per_mtok": "0"
+  },
+  "google/gemma-4-26b-a4b-it:tee": {
+   "name": "Google: Gemma 4 26B A4B  (TEE)",
+   "context_length": "262144",
+   "prompt_per_mtok": "0.045",
+   "completion_per_mtok": "0.165"
   },
   "google/gemma-4-31b-it": {
    "name": "Google: Gemma 4 31B",
@@ -2407,7 +2443,7 @@
   },
   "mistralai/mistral-small-3.2-24b-instruct": {
    "name": "Mistral: Mistral Small 3.2 24B",
-   "context_length": "256000",
+   "context_length": "131072",
    "prompt_per_mtok": "0.075",
    "completion_per_mtok": "0.2"
   },
@@ -2523,8 +2559,8 @@
   "google/gemma-3-4b-it": {
    "name": "Google: Gemma 3 4B",
    "context_length": "131072",
-   "prompt_per_mtok": "0.05",
-   "completion_per_mtok": "0.1"
+   "prompt_per_mtok": "0.04",
+   "completion_per_mtok": "0.05"
   },
   "google/gemma-3-12b-it": {
    "name": "Google: Gemma 3 12B",
