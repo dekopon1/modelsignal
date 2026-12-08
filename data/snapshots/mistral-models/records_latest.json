@@ -13,6 +13,7 @@
  "Ministral 3 (8B)": {},
  "Ministral 3 (3B)": {},
  "Mistral Next": {},
+ "Crashstral": {},
  "Timestral": {},
  "Ministral 3": {},
  "Mistral 7B": {},
@@ -265,6 +266,13 @@
    "Deprecation": "Nov 6, 2025",
    "Retirement": "Nov 30, 2025",
    "Alternative": "Mistral Small 4"
+  },
+  "Codestral 25.01": {
+   "Version": "25.01",
+   "API": "codestral-2501",
+   "Deprecation": "Nov 6, 2025",
+   "Retirement": "Nov 30, 2025",
+   "Alternative": "Codestral"
   },
   "Mistral Small 3.0": {
    "Version": "25.01",
