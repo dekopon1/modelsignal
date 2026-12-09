@@ -1,4 +1,29 @@
 {
+ "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/": {
+  "title": "Dependabot self-hosted runners will require Docker 23+",
+  "date": "Tue, 08 Dec 2026 22:21:55 +0000",
+  "summary": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a…\nThe post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/": {
+  "title": "Dependabot alerts now pause on inactive repositories",
+  "date": "Tue, 08 Dec 2026 21:56:45 +0000",
+  "summary": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit…\nThe post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/": {
+  "title": "Manage custom pattern dry runs via REST API",
+  "date": "Tue, 08 Dec 2026 21:56:25 +0000",
+  "summary": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API.\nThe post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/": {
+  "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+  "date": "Tue, 08 Dec 2026 21:48:06 +0000",
+  "summary": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies.\nThe post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/": {
+  "title": "New Lightfield detector, fewer Google false positives",
+  "date": "Tue, 08 Dec 2026 19:32:08 +0000",
+  "summary": "This update expands secret scanning's detection coverage:\nThe post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog."
+ },
  "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/": {
   "title": "Billing contact email verification is now available",
   "date": "Fri, 04 Dec 2026 23:13:59 +0000",
@@ -23,30 +48,5 @@
   "title": "Repository code coverage view is now in public preview",
   "date": "Fri, 04 Dec 2026 18:06:45 +0000",
   "summary": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor…\nThe post Repository code coverage view is now in public preview appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/": {
-  "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-  "date": "Fri, 04 Dec 2026 09:57:29 +0000",
-  "summary": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec…\nThe post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/": {
-  "title": "GitHub Copilot server-to-server authentication is now generally available",
-  "date": "Fri, 04 Dec 2026 01:29:34 +0000",
-  "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l…\nThe post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/": {
-  "title": "Pull request Overview updates for comments and reviews",
-  "date": "Fri, 04 Dec 2026 00:30:02 +0000",
-  "summary": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page.\nThe post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/": {
-  "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-  "date": "Thu, 03 Dec 2026 23:47:58 +0000",
-  "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change.\nThe post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/": {
-  "title": "Focused issue timeline in public preview",
-  "date": "Thu, 03 Dec 2026 20:26:56 +0000",
-  "summary": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation.\nThe post Focused issue timeline in public preview appeared first on The GitHub Blog."
  }
 }
