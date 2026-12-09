@@ -1,11 +1,13 @@
 {
- "run_at": "2026-12-09T03:44:57Z",
+ "run_at": "2026-12-09T20:49:05Z",
  "results": [
   {
    "id": "anthropic-pricing",
    "ok": true,
-   "http_chars": 41482,
-   "changed": false
+   "http_chars": 41726,
+   "changed": true,
+   "changes": 0,
+   "announcements": 0
   },
   {
    "id": "anthropic-limits",
@@ -16,9 +18,9 @@
   {
    "id": "openrouter-models",
    "ok": true,
-   "http_chars": 942302,
+   "http_chars": 941694,
    "changed": true,
-   "changes": 16,
+   "changes": 21,
    "announcements": 0
   },
   {
@@ -30,13 +32,15 @@
   {
    "id": "mistral-models",
    "ok": true,
-   "http_chars": 1201580,
-   "changed": false
+   "http_chars": 1202268,
+   "changed": true,
+   "changes": 0,
+   "announcements": 0
   },
   {
    "id": "google-gemini-pricing",
    "ok": true,
-   "http_chars": 156888,
+   "http_chars": 157025,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -44,7 +48,7 @@
   {
    "id": "github-copilot-plans",
    "ok": true,
-   "http_chars": 1102148,
+   "http_chars": 1103031,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -52,7 +56,7 @@
   {
    "id": "github-copilot-premium",
    "ok": true,
-   "http_chars": 635549,
+   "http_chars": 636432,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -60,21 +64,23 @@
   {
    "id": "anthropic-changelog",
    "ok": true,
-   "http_chars": 161249,
-   "changed": false
+   "http_chars": 165474,
+   "changed": true,
+   "changes": 0,
+   "announcements": 1
   },
   {
    "id": "github-changelog-rss",
    "ok": true,
-   "http_chars": 48945,
+   "http_chars": 50316,
    "changed": true,
    "changes": 0,
-   "announcements": 5
+   "announcements": 1
   },
   {
    "id": "openai-news-rss",
    "ok": true,
-   "http_chars": 881439,
+   "http_chars": 882781,
    "changed": true,
    "changes": 0,
    "announcements": 2
@@ -82,7 +88,7 @@
   {
    "id": "gemini-release-notes",
    "ok": true,
-   "http_chars": 124366,
+   "http_chars": 124483,
    "changed": true,
    "changes": 0,
    "announcements": 0

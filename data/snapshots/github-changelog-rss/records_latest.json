@@ -24,6 +24,11 @@
   "date": "Tue, 08 Dec 2026 19:32:08 +0000",
   "summary": "This update expands secret scanning's detection coverage:\nThe post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog."
  },
+ "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/": {
+  "title": "GitHub Copilot in Visual Studio — November update",
+  "date": "Mon, 07 Dec 2026 23:47:58 +0000",
+  "summary": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update.\nThe post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog."
+ },
  "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/": {
   "title": "Billing contact email verification is now available",
   "date": "Fri, 04 Dec 2026 23:13:59 +0000",
@@ -43,10 +48,5 @@
   "title": "GitHub Copilot in VS Code, November 2026 releases",
   "date": "Fri, 04 Dec 2026 20:53:47 +0000",
   "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026.\nThe post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/": {
-  "title": "Repository code coverage view is now in public preview",
-  "date": "Fri, 04 Dec 2026 18:06:45 +0000",
-  "summary": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor…\nThe post Repository code coverage view is now in public preview appeared first on The GitHub Blog."
  }
 }
