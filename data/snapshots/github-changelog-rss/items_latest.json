@@ -1,4 +1,14 @@
 {
+ "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/": {
+  "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+  "date": "Thu, 10 Dec 2026 06:51:01 +0000",
+  "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p…\nThe post Work with Word, Excel and PowerPoint files in the GitHub Copilot app appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/": {
+  "title": "Severity filters for GitHub Copilot code review",
+  "date": "Wed, 09 Dec 2026 22:36:10 +0000",
+  "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.\nThe post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog."
+ },
  "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/": {
   "title": "Dependabot self-hosted runners will require Docker 23+",
   "date": "Tue, 08 Dec 2026 22:21:55 +0000",
@@ -38,15 +48,5 @@
   "title": "New GitHub Apps and OAuth apps require expiring user tokens",
   "date": "Fri, 04 Dec 2026 22:59:55 +0000",
   "summary": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected.\nThe post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/": {
-  "title": "Copilot usage metrics API adds user pull request activity",
-  "date": "Fri, 04 Dec 2026 22:38:42 +0000",
-  "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how…\nThe post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/": {
-  "title": "GitHub Copilot in VS Code, November 2026 releases",
-  "date": "Fri, 04 Dec 2026 20:53:47 +0000",
-  "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026.\nThe post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog."
  }
 }
