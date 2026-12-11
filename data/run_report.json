@@ -1,11 +1,13 @@
 {
- "run_at": "2026-12-10T14:24:32Z",
+ "run_at": "2026-12-11T09:12:11Z",
  "results": [
   {
    "id": "anthropic-pricing",
    "ok": true,
-   "http_chars": 41726,
-   "changed": false
+   "http_chars": 41950,
+   "changed": true,
+   "changes": 0,
+   "announcements": 0
   },
   {
    "id": "anthropic-limits",
@@ -16,9 +18,9 @@
   {
    "id": "openrouter-models",
    "ok": true,
-   "http_chars": 940702,
+   "http_chars": 938562,
    "changed": true,
-   "changes": 19,
+   "changes": 14,
    "announcements": 0
   },
   {
@@ -30,15 +32,15 @@
   {
    "id": "mistral-models",
    "ok": true,
-   "http_chars": 249206,
+   "http_chars": 1174285,
    "changed": true,
-   "changes": 54,
+   "changes": 50,
    "announcements": 0
   },
   {
    "id": "google-gemini-pricing",
    "ok": true,
-   "http_chars": 157183,
+   "http_chars": 158444,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -46,7 +48,7 @@
   {
    "id": "github-copilot-plans",
    "ok": true,
-   "http_chars": 1103810,
+   "http_chars": 1103375,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -54,7 +56,7 @@
   {
    "id": "github-copilot-premium",
    "ok": true,
-   "http_chars": 637211,
+   "http_chars": 637175,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -62,31 +64,31 @@
   {
    "id": "anthropic-changelog",
    "ok": true,
-   "http_chars": 166326,
+   "http_chars": 167281,
    "changed": true,
    "changes": 0,
-   "announcements": 0
+   "announcements": 1
   },
   {
    "id": "github-changelog-rss",
    "ok": true,
-   "http_chars": 38981,
+   "http_chars": 38669,
    "changed": true,
    "changes": 0,
-   "announcements": 2
+   "announcements": 6
   },
   {
    "id": "openai-news-rss",
    "ok": true,
-   "http_chars": 884024,
+   "http_chars": 885825,
    "changed": true,
    "changes": 0,
-   "announcements": 2
+   "announcements": 3
   },
   {
    "id": "gemini-release-notes",
    "ok": true,
-   "http_chars": 124636,
+   "http_chars": 126773,
    "changed": true,
    "changes": 0,
    "announcements": 0
