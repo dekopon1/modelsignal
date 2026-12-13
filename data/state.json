@@ -2,84 +2,84 @@
  "anthropic-pricing": {
   "hash": "f56e0643cf3f4991",
   "last_snapshot": "snapshots/anthropic-pricing/2026-12-11T091211Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:30Z",
+  "last_checked": "2026-12-13T13:21:17Z",
   "last_changed": "2026-12-03T07:07:27Z",
   "first_seen": "2026-08-22T20:02:52Z"
  },
  "anthropic-limits": {
   "hash": "32d89b8a34f0fd10",
   "last_snapshot": "snapshots/anthropic-limits/2026-12-04T075202Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:31Z",
+  "last_checked": "2026-12-13T13:21:17Z",
   "last_changed": "2026-12-01T01:55:00Z",
   "first_seen": "2026-08-22T20:02:52Z"
  },
  "openrouter-models": {
-  "hash": "35c9f74d90714959",
-  "last_snapshot": "snapshots/openrouter-models/2026-12-12T220331Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:31Z",
-  "last_changed": "2026-12-12T22:03:31Z",
+  "hash": "c04548e3a372ba9c",
+  "last_snapshot": "snapshots/openrouter-models/2026-12-13T132117Z.txt.gz",
+  "last_checked": "2026-12-13T13:21:17Z",
+  "last_changed": "2026-12-13T13:21:17Z",
   "first_seen": "2026-08-22T20:02:52Z"
  },
  "deepseek-pricing": {
   "hash": "c0261bed8b16d257",
   "last_snapshot": "snapshots/deepseek-pricing/2026-11-27T082148Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:32Z",
+  "last_checked": "2026-12-13T13:21:20Z",
   "last_changed": "2026-11-18T07:22:09Z",
   "first_seen": "2026-08-22T20:02:54Z"
  },
  "mistral-models": {
   "hash": "91c23d282dac6e9e",
   "last_snapshot": "snapshots/mistral-models/2026-12-12T055009Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:33Z",
+  "last_checked": "2026-12-13T13:21:20Z",
   "last_changed": "2026-12-11T09:12:15Z",
   "first_seen": "2026-08-22T20:02:54Z"
  },
  "google-gemini-pricing": {
-  "hash": "03f587ceec065d76",
-  "last_snapshot": "snapshots/google-gemini-pricing/2026-12-12T220333Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:33Z",
+  "hash": "31ab094061d4f503",
+  "last_snapshot": "snapshots/google-gemini-pricing/2026-12-13T132120Z.txt.gz",
+  "last_checked": "2026-12-13T13:21:20Z",
   "last_changed": "2026-11-03T00:55:26Z",
   "first_seen": "2026-08-22T20:02:55Z"
  },
  "github-copilot-plans": {
   "hash": "3e6bce1648cf66b3",
   "last_snapshot": "snapshots/github-copilot-plans/2026-12-12T055010Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:33Z",
+  "last_checked": "2026-12-13T13:21:20Z",
   "last_changed": "2026-10-28T22:31:50Z",
   "first_seen": "2026-08-22T20:02:55Z"
  },
  "github-copilot-premium": {
   "hash": "c3e7e7d46e50d7d7",
   "last_snapshot": "snapshots/github-copilot-premium/2026-12-12T055010Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:33Z",
+  "last_checked": "2026-12-13T13:21:20Z",
   "last_changed": "2026-08-31T22:48:41Z",
   "first_seen": "2026-08-22T20:02:56Z"
  },
  "anthropic-changelog": {
   "hash": "e7dfdd6bbf688470",
   "last_snapshot": "snapshots/anthropic-changelog/2026-12-12T055010Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:34Z",
+  "last_checked": "2026-12-13T13:21:21Z",
   "last_changed": "2026-12-12T05:50:10Z",
   "first_seen": "2026-08-22T20:02:56Z"
  },
  "github-changelog-rss": {
   "hash": "0ee4e53cc61edcaf",
   "last_snapshot": "snapshots/github-changelog-rss/2026-12-12T220334Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:34Z",
+  "last_checked": "2026-12-13T13:21:21Z",
   "last_changed": "2026-12-12T22:03:34Z",
   "first_seen": "2026-08-22T20:02:56Z"
  },
  "openai-news-rss": {
-  "hash": "ebea64a0d74d6bf8",
-  "last_snapshot": "snapshots/openai-news-rss/2026-12-12T220334Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:34Z",
+  "hash": "a4004ff67ce18e74",
+  "last_snapshot": "snapshots/openai-news-rss/2026-12-13T132121Z.txt.gz",
+  "last_checked": "2026-12-13T13:21:21Z",
   "last_changed": "2026-12-12T05:50:11Z",
   "first_seen": "2026-08-22T20:02:57Z"
  },
  "gemini-release-notes": {
-  "hash": "59cb3972b6f90d4e",
-  "last_snapshot": "snapshots/gemini-release-notes/2026-12-12T220334Z.txt.gz",
-  "last_checked": "2026-12-12T22:03:34Z",
+  "hash": "80f1d51e46e260ac",
+  "last_snapshot": "snapshots/gemini-release-notes/2026-12-13T132121Z.txt.gz",
+  "last_checked": "2026-12-13T13:21:21Z",
   "last_changed": "2026-10-30T12:49:24Z",
   "first_seen": "2026-08-22T20:02:57Z"
  }
