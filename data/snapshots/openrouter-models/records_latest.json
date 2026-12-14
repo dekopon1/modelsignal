@@ -102,7 +102,7 @@
   "~moonshotai/kimi-pro-latest": {
    "name": "MoonshotAI: Kimi Pro Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.253",
+   "prompt_per_mtok": "0.23",
    "completion_per_mtok": "8.1"
   },
   "stepfun/step-5": {
@@ -144,8 +144,8 @@
   "thinkingmachines/inkling-2-mini": {
    "name": "Thinking Machines: Inkling 2 Mini",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.06",
-   "completion_per_mtok": "0.24"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.3"
   },
   "thinkingmachines/inkling-2-mini:tee": {
    "name": "Thinking Machines: Inkling 2 Mini (TEE)",
@@ -420,7 +420,7 @@
   "moonshotai/kimi-k3.1-pro": {
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.253",
+   "prompt_per_mtok": "0.23",
    "completion_per_mtok": "8.1"
   },
   "moonshotai/kimi-k3.1-pro:batch": {
@@ -438,8 +438,8 @@
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.6"
+   "prompt_per_mtok": "0.3",
+   "completion_per_mtok": "1.2"
   },
   "deepseek/deepseek-v4.1-flash-1017:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
@@ -462,7 +462,7 @@
   "reflection/beam-1.0-501b-a23b": {
    "name": "Reflection: Beam 1.0 501B A23B",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.3",
+   "prompt_per_mtok": "0.25",
    "completion_per_mtok": "1"
   },
   "prism-ml/ternary-bonsai-2-9b": {
@@ -758,8 +758,8 @@
   "~deepseek/deepseek-pro-latest": {
    "name": "DeepSeek: DeepSeek Pro Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.5491",
-   "completion_per_mtok": "1.6474"
+   "prompt_per_mtok": "0.55",
+   "completion_per_mtok": "2"
   },
   "~deepseek/deepseek-flash-latest": {
    "name": "DeepSeek: DeepSeek Flash Latest",
@@ -830,8 +830,8 @@
   "deepseek/deepseek-v4.1-flash": {
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0498",
-   "completion_per_mtok": "0.1992"
+   "prompt_per_mtok": "0.05",
+   "completion_per_mtok": "0.48"
   },
   "deepseek/deepseek-v4.1-flash:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash (batch)",
@@ -923,7 +923,7 @@
    "name": "Z.ai: GLM Flash Latest",
    "context_length": "1048576",
    "prompt_per_mtok": "0.0356",
-   "completion_per_mtok": "0.093"
+   "completion_per_mtok": "0.0815"
   },
   "~z-ai/glm-flash-latest:tee": {
    "name": "Z.ai: GLM Flash Latest (TEE)",
@@ -1006,8 +1006,8 @@
   "qwen/qwen3.8-27b": {
    "name": "Qwen: Qwen3.8 27B",
    "context_length": "1024000",
-   "prompt_per_mtok": "0.06",
-   "completion_per_mtok": "1.96"
+   "prompt_per_mtok": "0.45",
+   "completion_per_mtok": "3"
   },
   "qwen/qwen3.8-27b:batch": {
    "name": "Qwen: Qwen3.8 27B (batch)",
@@ -1068,8 +1068,8 @@
   "nvidia/nemotron-3.5-lightning": {
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.05",
-   "completion_per_mtok": "0.16"
+   "prompt_per_mtok": "0.02",
+   "completion_per_mtok": "0.09"
   },
   "nvidia/nemotron-3.5-lightning:free": {
    "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
@@ -1092,8 +1092,8 @@
   "meta/muse-glimmer-30b": {
    "name": "Meta: Muse Glimmer 30B",
    "context_length": "131072",
-   "prompt_per_mtok": "0.3",
-   "completion_per_mtok": "1.2"
+   "prompt_per_mtok": "0.13",
+   "completion_per_mtok": "0.9"
   },
   "meta/muse-glimmer-30b:batch": {
    "name": "Meta: Muse Glimmer 30B (batch)",
@@ -1397,8 +1397,8 @@
   "qwen/qwen3.7-plus": {
    "name": "Qwen: Qwen3.7 Plus",
    "context_length": "1000000",
-   "prompt_per_mtok": "0.2208",
-   "completion_per_mtok": "0.8808"
+   "prompt_per_mtok": "0.32",
+   "completion_per_mtok": "1.28"
   },
   "qwen/qwen3.7-plus:batch": {
    "name": "Qwen: Qwen3.7 Plus (batch)",
@@ -1565,14 +1565,14 @@
   "qwen/qwen3.6-35b-a3b": {
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.12",
-   "completion_per_mtok": "0.9"
+   "prompt_per_mtok": "0.117",
+   "completion_per_mtok": "0.878"
   },
   "qwen/qwen3.6-27b": {
    "name": "Qwen: Qwen3.6 27B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.249",
-   "completion_per_mtok": "2.43"
+   "prompt_per_mtok": "0.32",
+   "completion_per_mtok": "3.2"
   },
   "qwen/qwen3.6-27b:tee": {
    "name": "Qwen: Qwen3.6 27B (TEE)",
@@ -1607,7 +1607,7 @@
   "deepseek/deepseek-v4-pro": {
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.89",
+   "prompt_per_mtok": "0.8882",
    "completion_per_mtok": "1.5069"
   },
   "deepseek/deepseek-v4-flash": {
@@ -1649,8 +1649,8 @@
   "z-ai/glm-5.1": {
    "name": "Z.ai: GLM 5.1",
    "context_length": "204800",
-   "prompt_per_mtok": "0.9394",
-   "completion_per_mtok": "2.9524"
+   "prompt_per_mtok": "1.4",
+   "completion_per_mtok": "4.4"
   },
   "z-ai/glm-5.1:tee": {
    "name": "Z.ai: GLM 5.1 (TEE)",
@@ -1661,8 +1661,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.0675",
-   "completion_per_mtok": "0.2025"
+   "prompt_per_mtok": "0.09",
+   "completion_per_mtok": "0.27"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -1799,8 +1799,8 @@
   "qwen/qwen3.5-9b": {
    "name": "Qwen: Qwen3.5-9B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.082",
-   "completion_per_mtok": "0.12"
+   "prompt_per_mtok": "0.085",
+   "completion_per_mtok": "0.125"
   },
   "openai/gpt-5.4-pro": {
    "name": "OpenAI: GPT-5.4 Pro",
@@ -1929,8 +1929,8 @@
   "qwen/qwen3.5-397b-a17b": {
    "name": "Qwen: Qwen3.5 397B A17B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.45",
-   "completion_per_mtok": "3"
+   "prompt_per_mtok": "0.6",
+   "completion_per_mtok": "3.6"
   },
   "minimax/minimax-m2.5": {
    "name": "MiniMax: MiniMax M2.5",
@@ -2001,8 +2001,8 @@
   "z-ai/glm-4.7": {
    "name": "Z.ai: GLM 4.7",
    "context_length": "202752",
-   "prompt_per_mtok": "0.4",
-   "completion_per_mtok": "1.75"
+   "prompt_per_mtok": "0.6",
+   "completion_per_mtok": "2.2"
   },
   "google/gemini-3-flash-preview": {
    "name": "Google: Gemini 3 Flash Preview",
