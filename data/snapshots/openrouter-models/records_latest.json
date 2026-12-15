@@ -1,5 +1,17 @@
 {
  "models": {
+  "deepseek/deepseek-v4.1-flash-1214": {
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0.018",
+   "completion_per_mtok": "0.3"
+  },
+  "deepseek/deepseek-v4.1-flash-1214:batch": {
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0.05",
+   "completion_per_mtok": "0.2"
+  },
   "openai/gpt-6.3-astra": {
    "name": "OpenAI: GPT-6.3 Astra",
    "context_length": "1050000",
@@ -102,7 +114,7 @@
   "~moonshotai/kimi-pro-latest": {
    "name": "MoonshotAI: Kimi Pro Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.23",
+   "prompt_per_mtok": "0.21",
    "completion_per_mtok": "8.1"
   },
   "stepfun/step-5": {
@@ -420,7 +432,7 @@
   "moonshotai/kimi-k3.1-pro": {
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.23",
+   "prompt_per_mtok": "0.21",
    "completion_per_mtok": "8.1"
   },
   "moonshotai/kimi-k3.1-pro:batch": {
@@ -438,8 +450,8 @@
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.3",
-   "completion_per_mtok": "1.2"
+   "prompt_per_mtok": "0.036",
+   "completion_per_mtok": "0.5"
   },
   "deepseek/deepseek-v4.1-flash-1017:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
@@ -462,7 +474,7 @@
   "reflection/beam-1.0-501b-a23b": {
    "name": "Reflection: Beam 1.0 501B A23B",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.25",
+   "prompt_per_mtok": "0.3",
    "completion_per_mtok": "1"
   },
   "prism-ml/ternary-bonsai-2-9b": {
@@ -566,8 +578,8 @@
   "inclusionai/ling-3.1-flash": {
    "name": "inclusionAI: Ling 3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.3",
-   "completion_per_mtok": "0.9"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.225"
   },
   "openai/gpt-6.1-sol-pro": {
    "name": "OpenAI: GPT-6.1 Sol Pro",
@@ -764,8 +776,8 @@
   "~deepseek/deepseek-flash-latest": {
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.026",
-   "completion_per_mtok": "0.26"
+   "prompt_per_mtok": "0.018",
+   "completion_per_mtok": "0.3"
   },
   "~deepseek/deepseek-flash-latest:tee": {
    "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
@@ -922,8 +934,8 @@
   "~z-ai/glm-flash-latest": {
    "name": "Z.ai: GLM Flash Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0356",
-   "completion_per_mtok": "0.0815"
+   "prompt_per_mtok": "0.042",
+   "completion_per_mtok": "0.184"
   },
   "~z-ai/glm-flash-latest:tee": {
    "name": "Z.ai: GLM Flash Latest (TEE)",
@@ -940,8 +952,8 @@
   "z-ai/glm-5.3-flash": {
    "name": "Z.ai: GLM 5.3 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.074",
-   "completion_per_mtok": "0.24"
+   "prompt_per_mtok": "0.042",
+   "completion_per_mtok": "0.184"
   },
   "z-ai/glm-5.3-flash:batch": {
    "name": "Z.ai: GLM 5.3 Flash (batch)",
@@ -982,8 +994,14 @@
   "~z-ai/glm-latest": {
    "name": "Z.ai: GLM Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "1.2",
-   "completion_per_mtok": "4"
+   "prompt_per_mtok": "1.4",
+   "completion_per_mtok": "4.4"
+  },
+  "~z-ai/glm-latest:free": {
+   "name": "Z.ai: GLM Latest (free)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0",
+   "completion_per_mtok": "0"
   },
   "tencent/hy-mt2-7b": {
    "name": "Tencent: Hy-MT2-7B",
@@ -1003,11 +1021,17 @@
    "prompt_per_mtok": "0.28",
    "completion_per_mtok": "1.249"
   },
+  "z-ai/glm-5.3:free": {
+   "name": "Z.ai: GLM 5.3 (free)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0",
+   "completion_per_mtok": "0"
+  },
   "qwen/qwen3.8-27b": {
    "name": "Qwen: Qwen3.8 27B",
    "context_length": "1024000",
-   "prompt_per_mtok": "0.45",
-   "completion_per_mtok": "3"
+   "prompt_per_mtok": "0.035",
+   "completion_per_mtok": "1.5"
   },
   "qwen/qwen3.8-27b:batch": {
    "name": "Qwen: Qwen3.8 27B (batch)",
@@ -1068,8 +1092,8 @@
   "nvidia/nemotron-3.5-lightning": {
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.02",
-   "completion_per_mtok": "0.09"
+   "prompt_per_mtok": "0.03",
+   "completion_per_mtok": "0.15"
   },
   "nvidia/nemotron-3.5-lightning:free": {
    "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
@@ -1110,8 +1134,8 @@
   "~deepseek/deepseek-v4-flash-latest": {
    "name": "DeepSeek: DeepSeek V4 Flash Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0458",
-   "completion_per_mtok": "0.27"
+   "prompt_per_mtok": "0.06",
+   "completion_per_mtok": "0.18"
   },
   "deepseek/deepseek-v4-flash-0731": {
    "name": "DeepSeek: DeepSeek V4 Flash 0731",
@@ -1198,8 +1222,8 @@
   "moonshotai/kimi-k3": {
    "name": "MoonshotAI: Kimi K3",
    "context_length": "1048576",
-   "prompt_per_mtok": "1.5",
-   "completion_per_mtok": "7.5"
+   "prompt_per_mtok": "0.192",
+   "completion_per_mtok": "15.9"
   },
   "moonshotai/kimi-k3:batch": {
    "name": "MoonshotAI: Kimi K3 (batch)",
@@ -1276,8 +1300,8 @@
   "openai/gpt-5.6-sol": {
    "name": "OpenAI: GPT-5.6 Sol",
    "context_length": "1050000",
-   "prompt_per_mtok": "5.5",
-   "completion_per_mtok": "33"
+   "prompt_per_mtok": "5",
+   "completion_per_mtok": "30"
   },
   "openai/gpt-5.6-sol:batch": {
    "name": "OpenAI: GPT-5.6 Sol (batch)",
@@ -1565,8 +1589,8 @@
   "qwen/qwen3.6-35b-a3b": {
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.117",
-   "completion_per_mtok": "0.878"
+   "prompt_per_mtok": "0.12",
+   "completion_per_mtok": "0.9"
   },
   "qwen/qwen3.6-27b": {
    "name": "Qwen: Qwen3.6 27B",
@@ -1608,7 +1632,7 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": "1048576",
    "prompt_per_mtok": "0.8882",
-   "completion_per_mtok": "1.5069"
+   "completion_per_mtok": "1.5075"
   },
   "deepseek/deepseek-v4-flash": {
    "name": "DeepSeek: DeepSeek V4 Flash 0423",
@@ -1722,13 +1746,15 @@
    "name": "Google: Lyria 3 Pro Preview",
    "context_length": "1048576",
    "prompt_per_mtok": "0",
-   "completion_per_mtok": "0"
+   "completion_per_mtok": "0",
+   "request_per_mtok": "80000"
   },
   "google/lyria-3-clip-preview": {
    "name": "Google: Lyria 3 Clip Preview",
    "context_length": "1048576",
    "prompt_per_mtok": "0",
-   "completion_per_mtok": "0"
+   "completion_per_mtok": "0",
+   "request_per_mtok": "40000"
   },
   "rekaai/reka-edge": {
    "name": "Reka Edge",
