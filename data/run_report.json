@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-15T10:01:27Z",
+ "run_at": "2026-12-16T05:54:30Z",
  "results": [
   {
    "id": "anthropic-pricing",
@@ -16,23 +16,21 @@
   {
    "id": "openrouter-models",
    "ok": true,
-   "http_chars": 936071,
+   "http_chars": 944889,
    "changed": true,
-   "changes": 27,
+   "changes": 25,
    "announcements": 0
   },
   {
    "id": "deepseek-pricing",
    "ok": true,
    "http_chars": 29528,
-   "changed": true,
-   "changes": 0,
-   "announcements": 0
+   "changed": false
   },
   {
    "id": "mistral-models",
    "ok": true,
-   "http_chars": 1173623,
+   "http_chars": 1173767,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -40,7 +38,7 @@
   {
    "id": "google-gemini-pricing",
    "ok": true,
-   "http_chars": 184324,
+   "http_chars": 187308,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -48,7 +46,7 @@
   {
    "id": "github-copilot-plans",
    "ok": true,
-   "http_chars": 1115650,
+   "http_chars": 1099853,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -56,7 +54,7 @@
   {
    "id": "github-copilot-premium",
    "ok": true,
-   "http_chars": 642290,
+   "http_chars": 647358,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -64,31 +62,31 @@
   {
    "id": "anthropic-changelog",
    "ok": true,
-   "http_chars": 168833,
-   "changed": true,
-   "changes": 0,
-   "announcements": 1
-  },
-  {
-   "id": "github-changelog-rss",
-   "ok": true,
-   "http_chars": 42539,
+   "http_chars": 172099,
    "changed": true,
    "changes": 0,
    "announcements": 2
   },
   {
-   "id": "openai-news-rss",
+   "id": "github-changelog-rss",
    "ok": true,
-   "http_chars": 891008,
+   "http_chars": 49283,
    "changed": true,
    "changes": 0,
-   "announcements": 7
+   "announcements": 10
+  },
+  {
+   "id": "openai-news-rss",
+   "ok": true,
+   "http_chars": 893408,
+   "changed": true,
+   "changes": 0,
+   "announcements": 4
   },
   {
    "id": "gemini-release-notes",
    "ok": true,
-   "http_chars": 125044,
+   "http_chars": 128649,
    "changed": true,
    "changes": 0,
    "announcements": 0

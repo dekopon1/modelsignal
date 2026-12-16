@@ -1,52 +1,52 @@
 {
- "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/": {
-  "title": "npm to end direct publishing with bypass-2FA tokens",
-  "date": "Mon, 14 Dec 2026 20:10:38 +0000",
-  "summary": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir…\nThe post npm to end direct publishing with bypass-2FA tokens appeared first on The GitHub Blog."
+ "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/": {
+  "title": "Secret scanning adds detectors for Datadog and Siemens",
+  "date": "Wed, 16 Dec 2026 02:20:04 +0000",
+  "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories.\nThe post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog."
  },
- "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/": {
-  "title": "Package firewall now supports Python packages",
-  "date": "Mon, 14 Dec 2026 18:23:16 +0000",
-  "summary": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages.\nThe post Package firewall now supports Python packages appeared first on The GitHub Blog."
+ "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/": {
+  "title": "On-demand secret scanning expands to VS Code Chat",
+  "date": "Wed, 16 Dec 2026 02:12:13 +0000",
+  "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…\nThe post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog."
  },
- "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/": {
-  "title": "Decision models in GitHub Copilot",
-  "date": "Sat, 12 Dec 2026 20:14:56 +0000",
-  "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients.\nThe post Decision models in GitHub Copilot appeared first on The GitHub Blog."
+ "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/": {
+  "title": "GitHub Copilot models deprecated on December 14, 2026",
+  "date": "Tue, 15 Dec 2026 21:59:30 +0000",
+  "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…\nThe post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog."
  },
- "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/": {
-  "title": "GPT-6.3 Astra in GitHub Copilot",
-  "date": "Sat, 12 Dec 2026 00:36:06 +0000",
-  "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol…\nThe post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog."
+ "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/": {
+  "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+  "date": "Tue, 15 Dec 2026 21:31:11 +0000",
+  "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.\nThe post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog."
  },
- "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/": {
-  "title": "Improvements to GitHub Copilot usage reporting",
-  "date": "Sat, 12 Dec 2026 00:11:13 +0000",
-  "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co…\nThe post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog."
+ "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/": {
+  "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+  "date": "Tue, 15 Dec 2026 21:10:27 +0000",
+  "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…\nThe post GitHub Enterprise Cloud with data residency in India and Brazil is generally available appeared first on The GitHub Blog."
  },
- "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/": {
-  "title": "Issue statuses and repository boards preview improvements",
-  "date": "Thu, 10 Dec 2026 19:43:04 +0000",
-  "summary": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback.\nThe post Issue statuses and repository boards preview improvements appeared first on The GitHub Blog."
+ "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/": {
+  "title": "GitHub Enterprise Server 3.23 is now generally available",
+  "date": "Tue, 15 Dec 2026 20:55:08 +0000",
+  "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nThe post GitHub Enterprise Server 3.23 is now generally available appeared first on The GitHub Blog."
  },
- "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/": {
-  "title": "Programmatic tool calling in GitHub Copilot",
-  "date": "Thu, 10 Dec 2026 19:34:24 +0000",
-  "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview.\nThe post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog."
+ "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/": {
+  "title": "GitHub Copilot now supports computer use in cloud sessions",
+  "date": "Tue, 15 Dec 2026 15:42:40 +0000",
+  "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nThe post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog."
  },
- "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/": {
-  "title": "Issue artifacts are now generally available",
-  "date": "Thu, 10 Dec 2026 18:37:50 +0000",
-  "summary": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio…\nThe post Issue artifacts are now generally available appeared first on The GitHub Blog."
+ "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/": {
+  "title": "Pull request artifacts are now in public preview",
+  "date": "Tue, 15 Dec 2026 15:42:40 +0000",
+  "summary": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n…\nThe post Pull request artifacts are now in public preview appeared first on The GitHub Blog."
  },
- "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/": {
-  "title": "View and remove organization access to your npm packages",
-  "date": "Thu, 10 Dec 2026 17:57:14 +0000",
-  "summary": "You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante…\nThe post View and remove organization access to your npm packages appeared first on The GitHub Blog."
+ "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/": {
+  "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+  "date": "Tue, 15 Dec 2026 15:42:40 +0000",
+  "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…\nThe post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog."
  },
- "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/": {
-  "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-  "date": "Thu, 10 Dec 2026 17:56:49 +0000",
-  "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you.\nThe post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog."
+ "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/": {
+  "title": "Copilot Automations: easier sharing and new tools",
+  "date": "Tue, 15 Dec 2026 15:42:40 +0000",
+  "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.\nThe post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog."
  }
 }
