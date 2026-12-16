@@ -1,4 +1,24 @@
 {
+ "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/": {
+  "title": "MCP Apps in the GitHub Copilot app",
+  "date": "Wed, 16 Dec 2026 16:50:08 +0000",
+  "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.\nThe post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/": {
+  "title": "New IP ranges for GitHub Enterprise Importer",
+  "date": "Wed, 16 Dec 2026 16:11:41 +0000",
+  "summary": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition:\nThe post New IP ranges for GitHub Enterprise Importer appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/": {
+  "title": "Download GitHub Enterprise Server licenses with the REST API",
+  "date": "Wed, 16 Dec 2026 14:49:35 +0000",
+  "summary": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying…\nThe post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/": {
+  "title": "Weekly scheduled AI scans for repositories",
+  "date": "Wed, 16 Dec 2026 11:50:25 +0000",
+  "summary": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings…\nThe post Weekly scheduled AI scans for repositories appeared first on The GitHub Blog."
+ },
  "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/": {
   "title": "Secret scanning adds detectors for Datadog and Siemens",
   "date": "Wed, 16 Dec 2026 02:20:04 +0000",
@@ -28,25 +48,5 @@
   "title": "GitHub Enterprise Server 3.23 is now generally available",
   "date": "Tue, 15 Dec 2026 20:55:08 +0000",
   "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nThe post GitHub Enterprise Server 3.23 is now generally available appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/": {
-  "title": "GitHub Copilot now supports computer use in cloud sessions",
-  "date": "Tue, 15 Dec 2026 15:42:40 +0000",
-  "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nThe post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/": {
-  "title": "Pull request artifacts are now in public preview",
-  "date": "Tue, 15 Dec 2026 15:42:40 +0000",
-  "summary": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n…\nThe post Pull request artifacts are now in public preview appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/": {
-  "title": "Agent Merge in the cloud adds review fixes and easier rollout",
-  "date": "Tue, 15 Dec 2026 15:42:40 +0000",
-  "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…\nThe post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/": {
-  "title": "Copilot Automations: easier sharing and new tools",
-  "date": "Tue, 15 Dec 2026 15:42:40 +0000",
-  "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.\nThe post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog."
  }
 }

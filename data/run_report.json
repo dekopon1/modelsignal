@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T05:54:30Z",
+ "run_at": "2026-12-16T17:09:07Z",
  "results": [
   {
    "id": "anthropic-pricing",
@@ -16,21 +16,23 @@
   {
    "id": "openrouter-models",
    "ok": true,
-   "http_chars": 944889,
+   "http_chars": 945793,
    "changed": true,
-   "changes": 25,
+   "changes": 8,
    "announcements": 0
   },
   {
    "id": "deepseek-pricing",
    "ok": true,
    "http_chars": 29528,
-   "changed": false
+   "changed": true,
+   "changes": 0,
+   "announcements": 0
   },
   {
    "id": "mistral-models",
    "ok": true,
-   "http_chars": 1173767,
+   "http_chars": 1174549,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -38,7 +40,7 @@
   {
    "id": "google-gemini-pricing",
    "ok": true,
-   "http_chars": 187308,
+   "http_chars": 181229,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -46,7 +48,7 @@
   {
    "id": "github-copilot-plans",
    "ok": true,
-   "http_chars": 1099853,
+   "http_chars": 1100756,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -54,7 +56,7 @@
   {
    "id": "github-copilot-premium",
    "ok": true,
-   "http_chars": 647358,
+   "http_chars": 648261,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -62,31 +64,31 @@
   {
    "id": "anthropic-changelog",
    "ok": true,
-   "http_chars": 172099,
+   "http_chars": 172643,
    "changed": true,
    "changes": 0,
-   "announcements": 2
+   "announcements": 0
   },
   {
    "id": "github-changelog-rss",
    "ok": true,
-   "http_chars": 49283,
-   "changed": true,
-   "changes": 0,
-   "announcements": 10
-  },
-  {
-   "id": "openai-news-rss",
-   "ok": true,
-   "http_chars": 893408,
+   "http_chars": 37621,
    "changed": true,
    "changes": 0,
    "announcements": 4
   },
   {
+   "id": "openai-news-rss",
+   "ok": true,
+   "http_chars": 894621,
+   "changed": true,
+   "changes": 0,
+   "announcements": 2
+  },
+  {
    "id": "gemini-release-notes",
    "ok": true,
-   "http_chars": 128649,
+   "http_chars": 129513,
    "changed": true,
    "changes": 0,
    "announcements": 0
