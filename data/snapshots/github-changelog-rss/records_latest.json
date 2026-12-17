@@ -1,4 +1,9 @@
 {
+ "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/": {
+  "title": "GitHub Copilot is now generally available in Xcode",
+  "date": "Thu, 17 Dec 2026 01:09:56 +0000",
+  "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…\nThe post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog."
+ },
  "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/": {
   "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
   "date": "Wed, 16 Dec 2026 21:58:26 +0000",
@@ -43,10 +48,5 @@
   "title": "On-demand secret scanning expands to VS Code Chat",
   "date": "Wed, 16 Dec 2026 02:12:13 +0000",
   "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…\nThe post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/": {
-  "title": "GitHub Copilot models deprecated on December 14, 2026",
-  "date": "Tue, 15 Dec 2026 21:59:30 +0000",
-  "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…\nThe post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog."
  }
 }
