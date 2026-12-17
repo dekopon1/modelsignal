@@ -58,8 +58,8 @@
   "qwen/qwen4-35b-a3b": {
    "name": "Qwen: Qwen4 35B A3B",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.024",
-   "completion_per_mtok": "0.144"
+   "prompt_per_mtok": "0.02",
+   "completion_per_mtok": "0.15"
   },
   "qwen/qwen4-35b-a3b:tee": {
    "name": "Qwen: Qwen4 35B A3B (TEE)",
@@ -133,7 +133,7 @@
   "~moonshotai/kimi-pro-latest": {
    "name": "MoonshotAI: Kimi Pro Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.21",
+   "prompt_per_mtok": "0.207",
    "completion_per_mtok": "8.1"
   },
   "stepfun/step-5": {
@@ -451,7 +451,7 @@
   "moonshotai/kimi-k3.1-pro": {
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.21",
+   "prompt_per_mtok": "0.207",
    "completion_per_mtok": "8.1"
   },
   "moonshotai/kimi-k3.1-pro:batch": {
@@ -493,8 +493,8 @@
   "reflection/beam-1.0-501b-a23b": {
    "name": "Reflection: Beam 1.0 501B A23B",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.26",
-   "completion_per_mtok": "1"
+   "prompt_per_mtok": "0.125",
+   "completion_per_mtok": "0.4"
   },
   "prism-ml/ternary-bonsai-2-9b": {
    "name": "PrismML: Ternary Bonsai 2 9B",
@@ -1602,8 +1602,8 @@
   "qwen/qwen3.6-35b-a3b": {
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.12",
-   "completion_per_mtok": "0.9"
+   "prompt_per_mtok": "0.117",
+   "completion_per_mtok": "0.878"
   },
   "qwen/qwen3.6-27b": {
    "name": "Qwen: Qwen3.6 27B",
@@ -1698,8 +1698,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.0765",
-   "completion_per_mtok": "0.2295"
+   "prompt_per_mtok": "0.09",
+   "completion_per_mtok": "0.27"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -2156,8 +2156,8 @@
   "deepseek/deepseek-v3.2": {
    "name": "DeepSeek: DeepSeek V3.2",
    "context_length": "163840",
-   "prompt_per_mtok": "0.28",
-   "completion_per_mtok": "0.42"
+   "prompt_per_mtok": "0.26",
+   "completion_per_mtok": "0.38"
   },
   "anthropic/claude-opus-4.5": {
    "name": "Anthropic: Claude Opus 4.5",
