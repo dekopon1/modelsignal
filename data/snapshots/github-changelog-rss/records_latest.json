@@ -1,4 +1,29 @@
 {
+ "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/": {
+  "title": "List GitHub Code Quality findings with the GitHub MCP server",
+  "date": "Thu, 17 Dec 2026 21:38:38 +0000",
+  "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.\nThe post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/": {
+  "title": "Rerun checks and manage reviews from pull request Overview",
+  "date": "Thu, 17 Dec 2026 20:17:50 +0000",
+  "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nThe post Rerun checks and manage reviews from pull request Overview appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/": {
+  "title": "Customize GitHub Copilot in the cloud with dotfiles",
+  "date": "Thu, 17 Dec 2026 17:45:23 +0000",
+  "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…\nThe post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/": {
+  "title": "Secret risk assessments now show enterprise public leaks",
+  "date": "Thu, 17 Dec 2026 16:46:51 +0000",
+  "summary": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is…\nThe post Secret risk assessments now show enterprise public leaks appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/": {
+  "title": "GitHub Code Quality checks billing before you enable it",
+  "date": "Thu, 17 Dec 2026 16:20:31 +0000",
+  "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi…\nThe post GitHub Code Quality checks billing before you enable it appeared first on The GitHub Blog."
+ },
  "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/": {
   "title": "GitHub Copilot is now generally available in Xcode",
   "date": "Thu, 17 Dec 2026 01:09:56 +0000",
@@ -23,30 +48,5 @@
   "title": "MCP Apps in the GitHub Copilot app",
   "date": "Wed, 16 Dec 2026 16:50:08 +0000",
   "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.\nThe post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/": {
-  "title": "New IP ranges for GitHub Enterprise Importer",
-  "date": "Wed, 16 Dec 2026 16:11:41 +0000",
-  "summary": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition:\nThe post New IP ranges for GitHub Enterprise Importer appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/": {
-  "title": "Download GitHub Enterprise Server licenses with the REST API",
-  "date": "Wed, 16 Dec 2026 14:49:35 +0000",
-  "summary": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying…\nThe post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/": {
-  "title": "Weekly scheduled AI scans for repositories",
-  "date": "Wed, 16 Dec 2026 11:50:25 +0000",
-  "summary": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings…\nThe post Weekly scheduled AI scans for repositories appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/": {
-  "title": "Secret scanning adds detectors for Datadog and Siemens",
-  "date": "Wed, 16 Dec 2026 02:20:04 +0000",
-  "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories.\nThe post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/": {
-  "title": "On-demand secret scanning expands to VS Code Chat",
-  "date": "Wed, 16 Dec 2026 02:12:13 +0000",
-  "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…\nThe post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog."
  }
 }
