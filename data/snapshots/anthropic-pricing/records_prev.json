@@ -221,7 +221,7 @@
    "Duration": "Cache valid for 1 hour"
   },
   "Cache read (hit)": {
-   "Multiplier": "0.1x base input price on most models",
+   "Multiplier": "0.025x to 0.1x base input price",
    "Duration": "Same duration as the preceding write"
   },
   "Claude Fable 5.2 and Claude Mythos 5.2": {

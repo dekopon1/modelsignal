@@ -89,6 +89,7 @@
   "Claude Sonnet 5.5": {},
   "Gemini 4 Carbon": {},
   "Gemini 4 Hydrogen": {},
+  "Gemini Helium": {},
   "Gemini 4 Neon": {},
   "GPT-5.3-Codex": {},
   "GPT-5.4 nano4": {},
@@ -104,9 +105,7 @@
   "GPT-6.3 Astra": {},
   "Grok 4.5": {},
   "Grok 4.7": {},
-  "Kimi K3": {},
   "Kimi K3.1 Pro": {},
-  "MAI-Code-1.1-Flash": {},
   "MAI Code 2": {},
   "MAI Code 2 Flash": {},
   "Claude Haiku 4.5": {}

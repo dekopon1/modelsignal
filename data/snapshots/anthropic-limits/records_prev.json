@@ -14,7 +14,8 @@
  "Reaching your spend cap": {},
  "Setting your own spend limit": {},
  "Rate limits": {},
- "Cache-aware ITPM": {
+ "Cache-aware ITPM": {},
+ "Limits by model and tier": {
   "Claude Fable 5.2": {
    "Maximum requests per minute (RPM)": "13,000",
    "Maximum input tokens per minute (ITPM)": "4,000,000",

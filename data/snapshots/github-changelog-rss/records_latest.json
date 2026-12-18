@@ -1,4 +1,29 @@
 {
+ "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/": {
+  "title": "GitHub Copilot models deprecated on December 18, 2026",
+  "date": "Fri, 18 Dec 2026 19:18:01 +0000",
+  "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\nThe post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/": {
+  "title": "GitHub Apps now trust Actions workflows as credentials",
+  "date": "Fri, 18 Dec 2026 19:13:01 +0000",
+  "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…\nThe post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/": {
+  "title": "Gemini Helium in GitHub Copilot",
+  "date": "Fri, 18 Dec 2026 18:58:43 +0000",
+  "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…\nThe post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/": {
+  "title": "AI Scan adds alerts for weak and classical cryptography",
+  "date": "Fri, 18 Dec 2026 13:37:18 +0000",
+  "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).\nThe post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/": {
+  "title": "Separate policy for Copilot in GitHub Mobile",
+  "date": "Fri, 18 Dec 2026 13:32:36 +0000",
+  "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.\nThe post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog."
+ },
  "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/": {
   "title": "Corrected VS Code agent counts in Copilot usage metrics",
   "date": "Fri, 18 Dec 2026 00:58:37 +0000",
@@ -23,30 +48,5 @@
   "title": "Customize GitHub Copilot in the cloud with dotfiles",
   "date": "Thu, 17 Dec 2026 17:45:23 +0000",
   "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…\nThe post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/": {
-  "title": "Secret risk assessments now show enterprise public leaks",
-  "date": "Thu, 17 Dec 2026 16:46:51 +0000",
-  "summary": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is…\nThe post Secret risk assessments now show enterprise public leaks appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/": {
-  "title": "GitHub Code Quality checks billing before you enable it",
-  "date": "Thu, 17 Dec 2026 16:20:31 +0000",
-  "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi…\nThe post GitHub Code Quality checks billing before you enable it appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/": {
-  "title": "GitHub Copilot is now generally available in Xcode",
-  "date": "Thu, 17 Dec 2026 01:09:56 +0000",
-  "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…\nThe post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/": {
-  "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
-  "date": "Wed, 16 Dec 2026 21:58:26 +0000",
-  "summary": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y…\nThe post GitHub CLI: Expiring tokens by default for new sign-ins appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/": {
-  "title": "Enterprise teams now support up to 15,000 members",
-  "date": "Wed, 16 Dec 2026 21:24:56 +0000",
-  "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00…\nThe post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog."
  }
 }
