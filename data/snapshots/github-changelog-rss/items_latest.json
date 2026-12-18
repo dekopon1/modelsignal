@@ -1,4 +1,14 @@
 {
+ "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/": {
+  "title": "Corrected VS Code agent counts in Copilot usage metrics",
+  "date": "Fri, 18 Dec 2026 00:58:37 +0000",
+  "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.\nThe post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/": {
+  "title": "GitHub Copilot app versions now available in the usage metrics API",
+  "date": "Fri, 18 Dec 2026 00:46:43 +0000",
+  "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.\nThe post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog."
+ },
  "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/": {
   "title": "List GitHub Code Quality findings with the GitHub MCP server",
   "date": "Thu, 17 Dec 2026 21:38:38 +0000",
@@ -38,15 +48,5 @@
   "title": "Enterprise teams now support up to 15,000 members",
   "date": "Wed, 16 Dec 2026 21:24:56 +0000",
   "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00…\nThe post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/": {
-  "title": "Assign code scanning alerts to agentic autofix via REST API",
-  "date": "Wed, 16 Dec 2026 19:42:21 +0000",
-  "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting…\nThe post Assign code scanning alerts to agentic autofix via REST API appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/": {
-  "title": "MCP Apps in the GitHub Copilot app",
-  "date": "Wed, 16 Dec 2026 16:50:08 +0000",
-  "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.\nThe post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog."
  }
 }
