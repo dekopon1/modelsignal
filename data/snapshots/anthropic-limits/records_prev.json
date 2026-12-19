@@ -94,7 +94,17 @@
  "Fast mode rate limits": {},
  "Monitoring your rate limits in the Console": {},
  "Requesting higher limits": {},
- "Setting lower limits for workspaces": {},
+ "Setting lower limits for workspaces": {
+  "1,500,000 (its limit)": {
+   "Left for other workspaces": "500,000"
+  },
+  "1,000,000": {
+   "Left for other workspaces": "1,000,000"
+  },
+  "0": {
+   "Left for other workspaces": "2,000,000"
+  }
+ },
  "Response headers": {
   "retry-after": {
    "Description": "The number of seconds to wait until you can retry the request. Earlier retries might fail. Not every 429 carries it; the spend-cap 429 never does (see Reaching your spend cap)."

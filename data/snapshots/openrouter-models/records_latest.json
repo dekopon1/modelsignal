@@ -1,5 +1,17 @@
 {
  "models": {
+  "prime-intellect/intellect-4": {
+   "name": "Prime Intellect: INTELLECT-4",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0.1",
+   "completion_per_mtok": "0.4"
+  },
+  "prime-intellect/intellect-4:free": {
+   "name": "Prime Intellect: INTELLECT-4 (free)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0",
+   "completion_per_mtok": "0"
+  },
   "~google/gemini-helium-latest": {
    "name": "Google: Gemini Helium Latest",
    "context_length": "1048576",
@@ -61,7 +73,7 @@
   "deepseek/deepseek-v4.1-flash-1214": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.034",
+   "prompt_per_mtok": "0.15",
    "completion_per_mtok": "0.6"
   },
   "deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -103,14 +115,14 @@
   "qwen/qwen4-35b-a3b": {
    "name": "Qwen: Qwen4 35B A3B",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.06",
-   "completion_per_mtok": "0.36"
+   "prompt_per_mtok": "0.02",
+   "completion_per_mtok": "0.15"
   },
   "qwen/qwen4-35b-a3b:tee": {
    "name": "Qwen: Qwen4 35B A3B (TEE)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.036",
-   "completion_per_mtok": "0.22"
+   "prompt_per_mtok": "0.029",
+   "completion_per_mtok": "0.175"
   },
   "minimax/minimax-m4": {
    "name": "MiniMax: MiniMax M4",
@@ -141,6 +153,12 @@
    "context_length": "1048576",
    "prompt_per_mtok": "0.78",
    "completion_per_mtok": "2.34"
+  },
+  "amazon/ergo-1.0:batch": {
+   "name": "Amazon Ergo (batch)",
+   "context_length": "1048576",
+   "prompt_per_mtok": "0.5",
+   "completion_per_mtok": "1.5"
   },
   "amazon/ergo-1.0:tee": {
    "name": "Amazon Ergo (TEE)",
@@ -501,8 +519,8 @@
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.075",
-   "completion_per_mtok": "0.3"
+   "prompt_per_mtok": "0.15",
+   "completion_per_mtok": "0.6"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
@@ -833,7 +851,7 @@
   "~deepseek/deepseek-flash-latest": {
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.034",
+   "prompt_per_mtok": "0.15",
    "completion_per_mtok": "0.6"
   },
   "~deepseek/deepseek-flash-latest:tee": {
@@ -1069,8 +1087,8 @@
   "qwen/qwen3.8-27b": {
    "name": "Qwen: Qwen3.8 27B",
    "context_length": "1024000",
-   "prompt_per_mtok": "0.04",
-   "completion_per_mtok": "1.35"
+   "prompt_per_mtok": "0.06",
+   "completion_per_mtok": "1.96"
   },
   "qwen/qwen3.8-27b:batch": {
    "name": "Qwen: Qwen3.8 27B (batch)",
@@ -1640,8 +1658,8 @@
   "qwen/qwen3.6-35b-a3b": {
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.12",
-   "completion_per_mtok": "0.9"
+   "prompt_per_mtok": "0.111",
+   "completion_per_mtok": "0.835"
   },
   "qwen/qwen3.6-27b": {
    "name": "Qwen: Qwen3.6 27B",
@@ -1724,8 +1742,8 @@
   "z-ai/glm-5.1": {
    "name": "Z.ai: GLM 5.1",
    "context_length": "204800",
-   "prompt_per_mtok": "1.4",
-   "completion_per_mtok": "4.4"
+   "prompt_per_mtok": "0.94",
+   "completion_per_mtok": "2.95"
   },
   "z-ai/glm-5.1:tee": {
    "name": "Z.ai: GLM 5.1 (TEE)",
@@ -1736,8 +1754,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.0329",
-   "completion_per_mtok": "0.1206"
+   "prompt_per_mtok": "0.0562",
+   "completion_per_mtok": "0.1688"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -1765,9 +1783,9 @@
   },
   "google/gemma-4-31b-it:tee": {
    "name": "Google: Gemma 4 31B (TEE)",
-   "context_length": "131072",
-   "prompt_per_mtok": "0.12",
-   "completion_per_mtok": "0.37"
+   "context_length": "262144",
+   "prompt_per_mtok": "0.096",
+   "completion_per_mtok": "0.296"
   },
   "qwen/qwen3.6-plus": {
    "name": "Qwen: Qwen3.6 Plus",
@@ -1855,12 +1873,6 @@
    "prompt_per_mtok": "0.075",
    "completion_per_mtok": "0.3"
   },
-  "z-ai/glm-5-turbo": {
-   "name": "Z.ai: GLM 5 Turbo",
-   "context_length": "202752",
-   "prompt_per_mtok": "1.2",
-   "completion_per_mtok": "4"
-  },
   "nvidia/nemotron-3-super-120b-a12b": {
    "name": "NVIDIA: Nemotron 3 Super",
    "context_length": "262144",
@@ -1876,8 +1888,8 @@
   "qwen/qwen3.5-9b": {
    "name": "Qwen: Qwen3.5-9B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.085",
-   "completion_per_mtok": "0.125"
+   "prompt_per_mtok": "0.06",
+   "completion_per_mtok": "0.088"
   },
   "openai/gpt-5.4-pro": {
    "name": "OpenAI: GPT-5.4 Pro",
@@ -2018,8 +2030,8 @@
   "z-ai/glm-5": {
    "name": "Z.ai: GLM 5",
    "context_length": "204800",
-   "prompt_per_mtok": "1",
-   "completion_per_mtok": "3.2"
+   "prompt_per_mtok": "0.6",
+   "completion_per_mtok": "1.92"
   },
   "anthropic/claude-opus-4.6": {
    "name": "Anthropic: Claude Opus 4.6",
@@ -2078,8 +2090,8 @@
   "z-ai/glm-4.7": {
    "name": "Z.ai: GLM 4.7",
    "context_length": "202752",
-   "prompt_per_mtok": "0.6",
-   "completion_per_mtok": "2.2"
+   "prompt_per_mtok": "0.4",
+   "completion_per_mtok": "1.75"
   },
   "google/gemini-3-flash-preview": {
    "name": "Google: Gemini 3 Flash Preview",
@@ -2355,12 +2367,6 @@
    "prompt_per_mtok": "0.25",
    "completion_per_mtok": "0.95"
   },
-  "z-ai/glm-4.5v": {
-   "name": "Z.ai: GLM 4.5V",
-   "context_length": "65536",
-   "prompt_per_mtok": "0.6",
-   "completion_per_mtok": "1.8"
-  },
   "openai/gpt-5": {
    "name": "OpenAI: GPT-5",
    "context_length": "400000",
@@ -2382,8 +2388,8 @@
   "openai/gpt-oss-120b": {
    "name": "OpenAI: gpt-oss-120b",
    "context_length": "131072",
-   "prompt_per_mtok": "0.09",
-   "completion_per_mtok": "0.36"
+   "prompt_per_mtok": "0.037",
+   "completion_per_mtok": "0.17"
   },
   "openai/gpt-oss-120b:batch": {
    "name": "OpenAI: gpt-oss-120b (batch)",
@@ -2438,12 +2444,6 @@
    "context_length": "262144",
    "prompt_per_mtok": "0.1",
    "completion_per_mtok": "0.3"
-  },
-  "z-ai/glm-4.5": {
-   "name": "Z.ai: GLM 4.5",
-   "context_length": "131072",
-   "prompt_per_mtok": "0.6",
-   "completion_per_mtok": "2.2"
   },
   "z-ai/glm-4.5-air": {
    "name": "Z.ai: GLM 4.5 Air",
@@ -2631,7 +2631,7 @@
    "name": "Google: Gemma 3 27B",
    "context_length": "131072",
    "prompt_per_mtok": "0.08",
-   "completion_per_mtok": "0.16"
+   "completion_per_mtok": "0.45"
   },
   "thedrummer/skyfall-36b-v2": {
    "name": "TheDrummer: Skyfall 36B V2",
