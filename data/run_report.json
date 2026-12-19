@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T05:03:56Z",
+ "run_at": "2026-12-19T11:57:42Z",
  "results": [
   {
    "id": "anthropic-pricing",
@@ -11,16 +11,14 @@
    "id": "anthropic-limits",
    "ok": true,
    "http_chars": 27039,
-   "changed": true,
-   "changes": 3,
-   "announcements": 0
+   "changed": false
   },
   {
    "id": "openrouter-models",
    "ok": true,
-   "http_chars": 958156,
+   "http_chars": 961511,
    "changed": true,
-   "changes": 27,
+   "changes": 6,
    "announcements": 0
   },
   {
@@ -38,7 +36,7 @@
   {
    "id": "google-gemini-pricing",
    "ok": true,
-   "http_chars": 195650,
+   "http_chars": 195911,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -47,25 +45,19 @@
    "id": "github-copilot-plans",
    "ok": true,
    "http_chars": 1093923,
-   "changed": true,
-   "changes": 0,
-   "announcements": 0
+   "changed": false
   },
   {
    "id": "github-copilot-premium",
    "ok": true,
    "http_chars": 648261,
-   "changed": true,
-   "changes": 0,
-   "announcements": 0
+   "changed": false
   },
   {
    "id": "anthropic-changelog",
    "ok": true,
    "http_chars": 177146,
-   "changed": true,
-   "changes": 0,
-   "announcements": 0
+   "changed": false
   },
   {
    "id": "github-changelog-rss",
@@ -79,12 +71,12 @@
    "http_chars": 909899,
    "changed": true,
    "changes": 0,
-   "announcements": 3
+   "announcements": 0
   },
   {
    "id": "gemini-release-notes",
    "ok": true,
-   "http_chars": 135325,
+   "http_chars": 135607,
    "changed": true,
    "changes": 0,
    "announcements": 0
