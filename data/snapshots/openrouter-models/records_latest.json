@@ -163,8 +163,8 @@
   "amazon/ergo-1.0": {
    "name": "Amazon Ergo",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.78",
-   "completion_per_mtok": "2.34"
+   "prompt_per_mtok": "1",
+   "completion_per_mtok": "3"
   },
   "amazon/ergo-1.0:batch": {
    "name": "Amazon Ergo (batch)",
@@ -1949,8 +1949,8 @@
   "qwen/qwen3.5-35b-a3b": {
    "name": "Qwen: Qwen3.5-35B-A3B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "1"
+   "prompt_per_mtok": "0.065",
+   "completion_per_mtok": "0.75"
   },
   "qwen/qwen3.5-27b": {
    "name": "Qwen: Qwen3.5-27B",
@@ -2066,8 +2066,8 @@
   "moonshotai/kimi-k2.5": {
    "name": "MoonshotAI: Kimi K2.5",
    "context_length": "262144",
-   "prompt_per_mtok": "0.6",
-   "completion_per_mtok": "3"
+   "prompt_per_mtok": "0.5",
+   "completion_per_mtok": "2.5"
   },
   "writer/palmyra-x5": {
    "name": "Writer: Palmyra X5",
