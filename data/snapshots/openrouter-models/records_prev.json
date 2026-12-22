@@ -12,11 +12,23 @@
    "prompt_per_mtok": "4",
    "completion_per_mtok": "20"
   },
+  "anthropic/claude-opus-5.6:batch": {
+   "name": "Anthropic: Claude Opus 5.6 (batch)",
+   "context_length": "1000000",
+   "prompt_per_mtok": "2",
+   "completion_per_mtok": "10"
+  },
   "anthropic/claude-sonnet-5.6": {
    "name": "Anthropic: Claude Sonnet 5.6",
    "context_length": "1000000",
    "prompt_per_mtok": "2",
    "completion_per_mtok": "10"
+  },
+  "anthropic/claude-sonnet-5.6:batch": {
+   "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+   "context_length": "1000000",
+   "prompt_per_mtok": "1",
+   "completion_per_mtok": "5"
   },
   "subquadratic/subq-savant-1.5": {
    "name": "Subquadratic: SubQ Savant 1.5",
@@ -94,23 +106,23 @@
    "prompt_per_mtok": "3.2",
    "completion_per_mtok": "17.6"
   },
-  "scaledown/toolcall-fast:free": {
-   "name": "ScaleDown: Toolcall Fast (free)",
+  "scaledown/toolcall-fast": {
+   "name": "ScaleDown: Toolcall Fast",
    "context_length": "100000",
-   "prompt_per_mtok": "0",
+   "prompt_per_mtok": "0.04",
    "completion_per_mtok": "0"
   },
   "deepseek/deepseek-v4.1-flash-1214": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.034",
-   "completion_per_mtok": "0.46"
+   "prompt_per_mtok": "0.15",
+   "completion_per_mtok": "0.6"
   },
   "deepseek/deepseek-v4.1-flash-1214:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": "1048576",
    "prompt_per_mtok": "0.045",
-   "completion_per_mtok": "0.194"
+   "completion_per_mtok": "0.174"
   },
   "deepseek/deepseek-v4.1-flash-1214:tee": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
@@ -193,8 +205,8 @@
   "amazon/ergo-1.0:batch": {
    "name": "Amazon Ergo (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.439",
-   "completion_per_mtok": "1.327"
+   "prompt_per_mtok": "0.485",
+   "completion_per_mtok": "1.466"
   },
   "amazon/ergo-1.0:tee": {
    "name": "Amazon Ergo (TEE)",
@@ -579,8 +591,8 @@
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.6"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.3"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
@@ -911,8 +923,8 @@
   "~deepseek/deepseek-flash-latest": {
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.034",
-   "completion_per_mtok": "0.46"
+   "prompt_per_mtok": "0.15",
+   "completion_per_mtok": "0.6"
   },
   "~deepseek/deepseek-flash-latest:tee": {
    "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
@@ -1307,12 +1319,6 @@
    "context_length": "1000000",
    "prompt_per_mtok": "2.5",
    "completion_per_mtok": "12.5"
-  },
-  "inclusionai/ling-3.0-flash": {
-   "name": "inclusionAI: Ling 3.0 Flash",
-   "context_length": "262144",
-   "prompt_per_mtok": "0.021",
-   "completion_per_mtok": "0.063"
   },
   "google/gemini-3.6-flash": {
    "name": "Google: Gemini 3.6 Flash",
@@ -1772,8 +1778,8 @@
   "deepseek/deepseek-v4-pro": {
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.8882",
-   "completion_per_mtok": "1.5082"
+   "prompt_per_mtok": "0.6812",
+   "completion_per_mtok": "1.5451"
   },
   "deepseek/deepseek-v4-flash": {
    "name": "DeepSeek: DeepSeek V4 Flash 0423",
@@ -1814,8 +1820,8 @@
   "z-ai/glm-5.1": {
    "name": "Z.ai: GLM 5.1",
    "context_length": "204800",
-   "prompt_per_mtok": "0.966",
-   "completion_per_mtok": "3.036"
+   "prompt_per_mtok": "1.25",
+   "completion_per_mtok": "4"
   },
   "z-ai/glm-5.1:tee": {
    "name": "Z.ai: GLM 5.1 (TEE)",
@@ -1826,8 +1832,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.075",
-   "completion_per_mtok": "0.225"
+   "prompt_per_mtok": "0.0638",
+   "completion_per_mtok": "0.1913"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -2179,12 +2185,6 @@
    "completion_per_mtok": "1.5",
    "image_per_mtok": "0.25"
   },
-  "nvidia/nemotron-3-nano-30b-a3b": {
-   "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-   "context_length": "262144",
-   "prompt_per_mtok": "0.06",
-   "completion_per_mtok": "0.24"
-  },
   "openai/gpt-5.2-chat": {
    "name": "OpenAI: GPT-5.2 Chat",
    "context_length": "128000",
@@ -2426,12 +2426,6 @@
    "context_length": "262144",
    "prompt_per_mtok": "0.1",
    "completion_per_mtok": "1.1"
-  },
-  "nousresearch/hermes-4-405b": {
-   "name": "Nous: Hermes 4 405B",
-   "context_length": "131072",
-   "prompt_per_mtok": "1",
-   "completion_per_mtok": "3"
   },
   "deepseek/deepseek-chat-v3.1": {
    "name": "DeepSeek: DeepSeek V3.1",
@@ -2703,7 +2697,7 @@
    "name": "Google: Gemma 3 27B",
    "context_length": "131072",
    "prompt_per_mtok": "0.08",
-   "completion_per_mtok": "0.16"
+   "completion_per_mtok": "0.45"
   },
   "thedrummer/skyfall-36b-v2": {
    "name": "TheDrummer: Skyfall 36B V2",
