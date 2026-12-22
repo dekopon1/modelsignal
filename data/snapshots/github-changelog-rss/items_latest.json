@@ -1,4 +1,19 @@
 {
+ "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/": {
+  "title": "Email notification fixes on github.com",
+  "date": "Mon, 21 Dec 2026 22:29:48 +0000",
+  "summary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the &quot;Pull Request pushes&quot; email setting.\nThe post Email notification fixes on github.com appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/": {
+  "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+  "date": "Mon, 21 Dec 2026 22:00:36 +0000",
+  "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot.\nThe post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog."
+ },
+ "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/": {
+  "title": "Issue timeline preview on by default and draft issue status",
+  "date": "Mon, 21 Dec 2026 18:07:50 +0000",
+  "summary": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda…\nThe post Issue timeline preview on by default and draft issue status appeared first on The GitHub Blog."
+ },
  "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/": {
   "title": "GPT-Ada is now in private preview for GitHub Copilot",
   "date": "Mon, 21 Dec 2026 14:43:59 +0000",
@@ -33,20 +48,5 @@
   "title": "Separate policy for Copilot in GitHub Mobile",
   "date": "Fri, 18 Dec 2026 13:32:36 +0000",
   "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.\nThe post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/": {
-  "title": "Corrected VS Code agent counts in Copilot usage metrics",
-  "date": "Fri, 18 Dec 2026 00:58:37 +0000",
-  "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.\nThe post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/": {
-  "title": "GitHub Copilot app versions now available in the usage metrics API",
-  "date": "Fri, 18 Dec 2026 00:46:43 +0000",
-  "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.\nThe post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog."
- },
- "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/": {
-  "title": "List GitHub Code Quality findings with the GitHub MCP server",
-  "date": "Thu, 17 Dec 2026 21:38:38 +0000",
-  "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.\nThe post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Blog."
  }
 }

@@ -42,6 +42,13 @@
    "Cache hits and refreshes": "$1 / MTok",
    "Output tokens": "$50 / MTok"
   },
+  "Claude Opus 5.6": {
+   "Base input tokens": "$4 / MTok",
+   "5m cache writes": "$5 / MTok",
+   "1h cache writes": "$8 / MTok",
+   "Cache hits and refreshes": "$0.20 / MTok<sup>2</sup>",
+   "Output tokens": "$20 / MTok"
+  },
   "Claude Opus 5.5": {
    "Base input tokens": "$4 / MTok",
    "5m cache writes": "$5 / MTok",
@@ -97,6 +104,13 @@
    "1h cache writes": "$30 / MTok",
    "Cache hits and refreshes": "$1.50 / MTok",
    "Output tokens": "$75 / MTok"
+  },
+  "Claude Sonnet 5.6": {
+   "Base input tokens": "$2 / MTok",
+   "5m cache writes": "$2.50 / MTok",
+   "1h cache writes": "$4 / MTok",
+   "Cache hits and refreshes": "$0.10 / MTok<sup>2</sup>",
+   "Output tokens": "$10 / MTok"
   },
   "Claude Sonnet 5.5": {
    "Base input tokens": "$2 / MTok",
@@ -232,11 +246,11 @@
    "Cache hit multiplier": "0.025x",
    "Cache hit price per million tokens": "$0.25 USD"
   },
-  "Claude Opus 5.5": {
+  "Claude Opus 5.6 and Claude Opus 5.5": {
    "Cache hit multiplier": "0.05x",
    "Cache hit price per million tokens": "$0.20 USD"
   },
-  "Claude Sonnet 5.5": {
+  "Claude Sonnet 5.6 and Claude Sonnet 5.5": {
    "Cache hit multiplier": "0.05x",
    "Cache hit price per million tokens": "$0.10 USD"
   },
@@ -254,6 +268,10 @@
   "Claude Mythos 5.2": {
    "Input": "$16 USD / MTok",
    "Output": "$80 USD / MTok"
+  },
+  "Claude Opus 5.6": {
+   "Input": "$8 USD / MTok",
+   "Output": "$40 USD / MTok"
   },
   "Claude Opus 5.5": {
    "Input": "$8 USD / MTok",
@@ -289,6 +307,10 @@
    "Batch input": "$5 / MTok",
    "Batch output": "$25 / MTok"
   },
+  "Claude Opus 5.6": {
+   "Batch input": "$2 / MTok",
+   "Batch output": "$10 / MTok"
+  },
   "Claude Opus 5.5": {
    "Batch input": "$2 / MTok",
    "Batch output": "$10 / MTok"
@@ -320,6 +342,10 @@
   "Claude Opus 4 (retired, except on Claude Models on Google Cloud (Google managed))": {
    "Batch input": "$7.50 / MTok",
    "Batch output": "$37.50 / MTok"
+  },
+  "Claude Sonnet 5.6": {
+   "Batch input": "$1 / MTok",
+   "Batch output": "$5 / MTok"
   },
   "Claude Sonnet 5.5": {
    "Batch input": "$1 / MTok",
@@ -356,6 +382,9 @@
  },
  "Long context pricing": {},
  "Tool use pricing": {
+  "Claude Opus 5.6": {
+   "Tool use system prompt tokens: auto, none": "285 tokens"
+  },
   "Claude Opus 5.5": {
    "Tool use system prompt tokens: auto, none": "286 tokens"
   },
@@ -386,6 +415,9 @@
   "Claude Opus 4 (retired, except on Claude Models on Google Cloud (Google managed))": {
    "Tool use system prompt tokens: auto, none": "313 tokens",
    "Tool use system prompt tokens: any, tool": "315 tokens"
+  },
+  "Claude Sonnet 5.6": {
+   "Tool use system prompt tokens: auto, none": "285 tokens"
   },
   "Claude Sonnet 5.5": {
    "Tool use system prompt tokens: auto, none": "286 tokens"

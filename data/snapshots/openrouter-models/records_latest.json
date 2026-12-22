@@ -1,5 +1,29 @@
 {
  "models": {
+  "openai/gpt-6.2-cyber": {
+   "name": "OpenAI: GPT-6.2 Cyber",
+   "context_length": "1050000",
+   "prompt_per_mtok": "40",
+   "completion_per_mtok": "200"
+  },
+  "anthropic/claude-opus-5.6": {
+   "name": "Anthropic: Claude Opus 5.6",
+   "context_length": "1000000",
+   "prompt_per_mtok": "4",
+   "completion_per_mtok": "20"
+  },
+  "anthropic/claude-sonnet-5.6": {
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "context_length": "1000000",
+   "prompt_per_mtok": "2",
+   "completion_per_mtok": "10"
+  },
+  "subquadratic/subq-savant-1.5": {
+   "name": "Subquadratic: SubQ Savant 1.5",
+   "context_length": "4194304",
+   "prompt_per_mtok": "0.05",
+   "completion_per_mtok": "0.25"
+  },
   "prime-intellect/intellect-4": {
    "name": "Prime Intellect: INTELLECT-4",
    "context_length": "1048576",
@@ -80,7 +104,7 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": "1048576",
    "prompt_per_mtok": "0.034",
-   "completion_per_mtok": "0.6"
+   "completion_per_mtok": "0.46"
   },
   "deepseek/deepseek-v4.1-flash-1214:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
@@ -882,7 +906,7 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": "1048576",
    "prompt_per_mtok": "0.034",
-   "completion_per_mtok": "0.6"
+   "completion_per_mtok": "0.46"
   },
   "~deepseek/deepseek-flash-latest:tee": {
    "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
@@ -1027,8 +1051,8 @@
   "~z-ai/glm-flash-latest": {
    "name": "Z.ai: GLM Flash Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.042",
-   "completion_per_mtok": "0.184"
+   "prompt_per_mtok": "0.11",
+   "completion_per_mtok": "0.6"
   },
   "~z-ai/glm-flash-latest:tee": {
    "name": "Z.ai: GLM Flash Latest (TEE)",
@@ -1045,8 +1069,8 @@
   "z-ai/glm-5.3-flash": {
    "name": "Z.ai: GLM 5.3 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.042",
-   "completion_per_mtok": "0.184"
+   "prompt_per_mtok": "0.11",
+   "completion_per_mtok": "0.6"
   },
   "z-ai/glm-5.3-flash:batch": {
    "name": "Z.ai: GLM 5.3 Flash (batch)",
@@ -1742,8 +1766,8 @@
   "deepseek/deepseek-v4-pro": {
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.8882",
-   "completion_per_mtok": "1.5082"
+   "prompt_per_mtok": "0.693",
+   "completion_per_mtok": "1.5522"
   },
   "deepseek/deepseek-v4-flash": {
    "name": "DeepSeek: DeepSeek V4 Flash 0423",
@@ -1796,8 +1820,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.075",
-   "completion_per_mtok": "0.225"
+   "prompt_per_mtok": "0.0638",
+   "completion_per_mtok": "0.1913"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -2430,8 +2454,8 @@
   "openai/gpt-oss-120b": {
    "name": "OpenAI: gpt-oss-120b",
    "context_length": "131072",
-   "prompt_per_mtok": "0.037",
-   "completion_per_mtok": "0.17"
+   "prompt_per_mtok": "0.09",
+   "completion_per_mtok": "0.36"
   },
   "openai/gpt-oss-120b:batch": {
    "name": "OpenAI: gpt-oss-120b (batch)",
@@ -2521,8 +2545,8 @@
   "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
    "name": "Venice: Uncensored",
    "context_length": "128000",
-   "prompt_per_mtok": "0.2",
-   "completion_per_mtok": "0.9"
+   "prompt_per_mtok": "0.1",
+   "completion_per_mtok": "0.45"
   },
   "tngtech/deepseek-r1t2-chimera": {
    "name": "TNG: DeepSeek R1T2 Chimera",
