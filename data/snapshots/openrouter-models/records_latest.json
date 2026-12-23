@@ -109,14 +109,14 @@
   "deepseek/deepseek-v4.1-flash-1214": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.019",
-   "completion_per_mtok": "0.13"
+   "prompt_per_mtok": "0.15",
+   "completion_per_mtok": "0.6"
   },
   "deepseek/deepseek-v4.1-flash-1214:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.034",
-   "completion_per_mtok": "0.131"
+   "prompt_per_mtok": "0.024",
+   "completion_per_mtok": "0.093"
   },
   "deepseek/deepseek-v4.1-flash-1214:tee": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
@@ -237,8 +237,8 @@
   "~moonshotai/kimi-pro-latest": {
    "name": "MoonshotAI: Kimi Pro Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "1.41",
-   "completion_per_mtok": "7.087"
+   "prompt_per_mtok": "0.3",
+   "completion_per_mtok": "8"
   },
   "~moonshotai/kimi-pro-latest:tee": {
    "name": "MoonshotAI: Kimi Pro Latest (TEE)",
@@ -573,8 +573,8 @@
   "moonshotai/kimi-k3.1-pro": {
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "context_length": "1048576",
-   "prompt_per_mtok": "1.41",
-   "completion_per_mtok": "7.087"
+   "prompt_per_mtok": "0.3",
+   "completion_per_mtok": "8"
   },
   "moonshotai/kimi-k3.1-pro:batch": {
    "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
@@ -923,8 +923,8 @@
   "~deepseek/deepseek-flash-latest": {
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.019",
-   "completion_per_mtok": "0.13"
+   "prompt_per_mtok": "0.15",
+   "completion_per_mtok": "0.6"
   },
   "~deepseek/deepseek-flash-latest:tee": {
    "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
@@ -1832,8 +1832,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.0638",
-   "completion_per_mtok": "0.1913"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.225"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -2672,8 +2672,8 @@
   "google/gemma-3-4b-it": {
    "name": "Google: Gemma 3 4B",
    "context_length": "131072",
-   "prompt_per_mtok": "0.04",
-   "completion_per_mtok": "0.05"
+   "prompt_per_mtok": "0.05",
+   "completion_per_mtok": "0.1"
   },
   "google/gemma-3-12b-it": {
    "name": "Google: Gemma 3 12B",
