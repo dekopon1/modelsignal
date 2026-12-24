@@ -127,8 +127,8 @@
   "deepseek/deepseek-v4.1-flash-1214:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.028",
-   "completion_per_mtok": "0.108"
+   "prompt_per_mtok": "0.025",
+   "completion_per_mtok": "0.15"
   },
   "deepseek/deepseek-v4.1-flash-1214:tee": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
@@ -603,8 +603,8 @@
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.6"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.3"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
@@ -1159,8 +1159,8 @@
   "z-ai/glm-5.3": {
    "name": "Z.ai: GLM 5.3",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.0774",
-   "completion_per_mtok": "1.554"
+   "prompt_per_mtok": "0.45",
+   "completion_per_mtok": "2"
   },
   "z-ai/glm-5.3:batch": {
    "name": "Z.ai: GLM 5.3 (batch)",
@@ -1375,8 +1375,8 @@
   "moonshotai/kimi-k3:tee": {
    "name": "MoonshotAI: Kimi K3 (TEE)",
    "context_length": "1048576",
-   "prompt_per_mtok": "1.85",
-   "completion_per_mtok": "9.5"
+   "prompt_per_mtok": "2.3",
+   "completion_per_mtok": "12"
   },
   "meta/muse-spark-1.1": {
    "name": "Meta: Muse Spark 1.1",
@@ -1711,8 +1711,8 @@
   "~moonshotai/kimi-latest:tee": {
    "name": "MoonshotAI: Kimi Latest (TEE)",
    "context_length": "1048576",
-   "prompt_per_mtok": "1.85",
-   "completion_per_mtok": "9.5"
+   "prompt_per_mtok": "2.3",
+   "completion_per_mtok": "12"
   },
   "~google/gemini-flash-latest": {
    "name": "Google: Gemini Flash Latest",
@@ -1784,8 +1784,8 @@
   "deepseek/deepseek-v4-pro": {
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.89",
-   "completion_per_mtok": "1.5016"
+   "prompt_per_mtok": "0.8789",
+   "completion_per_mtok": "1.5146"
   },
   "deepseek/deepseek-v4-flash": {
    "name": "DeepSeek: DeepSeek V4 Flash 0423",
@@ -1838,8 +1838,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.075",
-   "completion_per_mtok": "0.225"
+   "prompt_per_mtok": "0.0638",
+   "completion_per_mtok": "0.1913"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
