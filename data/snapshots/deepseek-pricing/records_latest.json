@@ -70,7 +70,7 @@
   }
  },
  "Search & Fetch API Pricing​": {
-  "Search API (text)": {
+  "Search API (text and image search)": {
    "Unit": "Per 1,000 successful requests",
    "Price": "$0.75"
   },
