@@ -229,8 +229,8 @@
   "amazon/ergo-1.0:batch": {
    "name": "Amazon Ergo (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.485",
-   "completion_per_mtok": "1.466"
+   "prompt_per_mtok": "0.5",
+   "completion_per_mtok": "1.286"
   },
   "amazon/ergo-1.0:tee": {
    "name": "Amazon Ergo (TEE)",
@@ -267,8 +267,8 @@
   "~moonshotai/kimi-pro-latest:tee": {
    "name": "MoonshotAI: Kimi Pro Latest (TEE)",
    "context_length": "1048576",
-   "prompt_per_mtok": "4",
-   "completion_per_mtok": "20"
+   "prompt_per_mtok": "2",
+   "completion_per_mtok": "10"
   },
   "stepfun/step-5": {
    "name": "StepFun: Step 5",
@@ -609,20 +609,20 @@
   "moonshotai/kimi-k3.1-pro:tee": {
    "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
    "context_length": "1048576",
-   "prompt_per_mtok": "4",
-   "completion_per_mtok": "20"
+   "prompt_per_mtok": "2",
+   "completion_per_mtok": "10"
   },
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.6"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.3"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.045",
-   "completion_per_mtok": "0.25"
+   "prompt_per_mtok": "0.04",
+   "completion_per_mtok": "0.3"
   },
   "deepseek/deepseek-v4.1-flash-1017:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
@@ -633,8 +633,8 @@
   "deepseek/deepseek-v4.1-flash-1017:tee": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.21",
-   "completion_per_mtok": "1.1"
+   "prompt_per_mtok": "0.3",
+   "completion_per_mtok": "1.2"
   },
   "elorian/glimpse": {
    "name": "Elorian: Glimpse",
@@ -1384,12 +1384,6 @@
    "prompt_per_mtok": "2.28",
    "completion_per_mtok": "11.4"
   },
-  "moonshotai/kimi-k3:tee": {
-   "name": "MoonshotAI: Kimi K3 (TEE)",
-   "context_length": "1048576",
-   "prompt_per_mtok": "2.3",
-   "completion_per_mtok": "12"
-  },
   "meta/muse-spark-1.1": {
    "name": "Meta: Muse Spark 1.1",
    "context_length": "1048576",
@@ -1719,12 +1713,6 @@
    "context_length": "1048576",
    "prompt_per_mtok": "0.192",
    "completion_per_mtok": "15.9"
-  },
-  "~moonshotai/kimi-latest:tee": {
-   "name": "MoonshotAI: Kimi Latest (TEE)",
-   "context_length": "1048576",
-   "prompt_per_mtok": "2.3",
-   "completion_per_mtok": "12"
   },
   "~google/gemini-flash-latest": {
    "name": "Google: Gemini Flash Latest",
@@ -2147,6 +2135,12 @@
    "prompt_per_mtok": "0.12",
    "completion_per_mtok": "0.8"
   },
+  "qwen/qwen3-coder-next:tee": {
+   "name": "Qwen: Qwen3 Coder Next (TEE)",
+   "context_length": "262144",
+   "prompt_per_mtok": "0.11",
+   "completion_per_mtok": "0.8"
+  },
   "moonshotai/kimi-k2.5": {
    "name": "MoonshotAI: Kimi K2.5",
    "context_length": "262144",
@@ -2391,6 +2385,12 @@
    "prompt_per_mtok": "0.15",
    "completion_per_mtok": "0.6"
   },
+  "qwen/qwen3-vl-30b-a3b-instruct:tee": {
+   "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+   "context_length": "262144",
+   "prompt_per_mtok": "0.17",
+   "completion_per_mtok": "0.65"
+  },
   "z-ai/glm-4.6": {
    "name": "Z.ai: GLM 4.6",
    "context_length": "202752",
@@ -2528,6 +2528,12 @@
    "context_length": "262144",
    "prompt_per_mtok": "0.09",
    "completion_per_mtok": "0.3"
+  },
+  "qwen/qwen3-30b-a3b-instruct-2507:tee": {
+   "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+   "context_length": "262144",
+   "prompt_per_mtok": "0.1",
+   "completion_per_mtok": "0.32"
   },
   "z-ai/glm-4.5-air": {
    "name": "Z.ai: GLM 4.5 Air",
@@ -2883,6 +2889,12 @@
    "name": "Mistral: Mistral Nemo",
    "context_length": "131072",
    "prompt_per_mtok": "0.029",
+   "completion_per_mtok": "0.03"
+  },
+  "mistralai/mistral-nemo:tee": {
+   "name": "Mistral: Mistral Nemo (TEE)",
+   "context_length": "131072",
+   "prompt_per_mtok": "0.03",
    "completion_per_mtok": "0.03"
   },
   "openai/gpt-4o-mini": {
