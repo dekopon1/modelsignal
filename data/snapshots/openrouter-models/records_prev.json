@@ -145,8 +145,8 @@
   "deepseek/deepseek-v4.1-flash-1214:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.023",
-   "completion_per_mtok": "0.135"
+   "prompt_per_mtok": "0.02",
+   "completion_per_mtok": "0.115"
   },
   "deepseek/deepseek-v4.1-flash-1214:tee": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
@@ -1862,8 +1862,8 @@
   "google/gemma-4-31b-it": {
    "name": "Google: Gemma 4 31B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.2",
-   "completion_per_mtok": "0.4"
+   "prompt_per_mtok": "0.069",
+   "completion_per_mtok": "0.116"
   },
   "google/gemma-4-31b-it:free": {
    "name": "Google: Gemma 4 31B (free)",
