@@ -145,8 +145,8 @@
   "deepseek/deepseek-v4.1-flash-1214:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.02",
-   "completion_per_mtok": "0.115"
+   "prompt_per_mtok": "0.023",
+   "completion_per_mtok": "0.135"
   },
   "deepseek/deepseek-v4.1-flash-1214:tee": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
@@ -235,8 +235,8 @@
   "amazon/ergo-1.0:batch": {
    "name": "Amazon Ergo (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.485",
-   "completion_per_mtok": "1.466"
+   "prompt_per_mtok": "0.5",
+   "completion_per_mtok": "1.337"
   },
   "amazon/ergo-1.0:tee": {
    "name": "Amazon Ergo (TEE)",
@@ -621,14 +621,14 @@
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.6"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.3"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.04",
-   "completion_per_mtok": "0.3"
+   "prompt_per_mtok": "0.098",
+   "completion_per_mtok": "0.294"
   },
   "deepseek/deepseek-v4.1-flash-1017:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
