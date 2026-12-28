@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-28T06:17:20Z",
+ "run_at": "2026-12-28T22:23:06Z",
  "results": [
   {
    "id": "anthropic-pricing",
@@ -16,9 +16,9 @@
   {
    "id": "openrouter-models",
    "ok": true,
-   "http_chars": 1001336,
+   "http_chars": 991771,
    "changed": true,
-   "changes": 7,
+   "changes": 10,
    "announcements": 0
   },
   {
@@ -30,13 +30,15 @@
   {
    "id": "mistral-models",
    "ok": true,
-   "http_chars": 1222771,
-   "changed": false
+   "http_chars": 1225134,
+   "changed": true,
+   "changes": 0,
+   "announcements": 0
   },
   {
    "id": "google-gemini-pricing",
    "ok": true,
-   "http_chars": 196084,
+   "http_chars": 196062,
    "changed": true,
    "changes": 0,
    "announcements": 0
@@ -76,7 +78,7 @@
   {
    "id": "gemini-release-notes",
    "ok": true,
-   "http_chars": 135790,
+   "http_chars": 137045,
    "changed": true,
    "changes": 0,
    "announcements": 0
