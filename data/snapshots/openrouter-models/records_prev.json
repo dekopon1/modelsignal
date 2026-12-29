@@ -187,8 +187,8 @@
   "qwen/qwen4-35b-a3b": {
    "name": "Qwen: Qwen4 35B A3B",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.02",
-   "completion_per_mtok": "0.15"
+   "prompt_per_mtok": "0.06",
+   "completion_per_mtok": "0.36"
   },
   "qwen/qwen4-35b-a3b:batch": {
    "name": "Qwen: Qwen4 35B A3B (batch)",
@@ -459,8 +459,8 @@
   "thinkingmachines/inkling-2-small": {
    "name": "Thinking Machines: Inkling 2 Small",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.5"
+   "prompt_per_mtok": "0.19",
+   "completion_per_mtok": "1.5"
   },
   "thinkingmachines/inkling-2-small:tee": {
    "name": "Thinking Machines: Inkling 2 Small (TEE)",
@@ -621,8 +621,8 @@
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.6"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.3"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
@@ -1790,7 +1790,7 @@
   "deepseek/deepseek-v4-pro": {
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.89",
+   "prompt_per_mtok": "0.8789",
    "completion_per_mtok": "1.5069"
   },
   "deepseek/deepseek-v4-flash": {
@@ -1844,8 +1844,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.075",
-   "completion_per_mtok": "0.225"
+   "prompt_per_mtok": "0.0638",
+   "completion_per_mtok": "0.1913"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -1862,8 +1862,8 @@
   "google/gemma-4-31b-it": {
    "name": "Google: Gemma 4 31B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.063",
-   "completion_per_mtok": "0.106"
+   "prompt_per_mtok": "0.083",
+   "completion_per_mtok": "0.139"
   },
   "google/gemma-4-31b-it:free": {
    "name": "Google: Gemma 4 31B (free)",
