@@ -139,13 +139,13 @@
   "deepseek/deepseek-v4.1-flash-1214": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.02",
-   "completion_per_mtok": "0.1"
+   "prompt_per_mtok": "0.015",
+   "completion_per_mtok": "0.06"
   },
   "deepseek/deepseek-v4.1-flash-1214:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.023",
+   "prompt_per_mtok": "0.038",
    "completion_per_mtok": "0.135"
   },
   "deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -621,8 +621,8 @@
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.075",
-   "completion_per_mtok": "0.3"
+   "prompt_per_mtok": "0.15",
+   "completion_per_mtok": "0.6"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
@@ -953,8 +953,8 @@
   "~deepseek/deepseek-flash-latest": {
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.02",
-   "completion_per_mtok": "0.1"
+   "prompt_per_mtok": "0.015",
+   "completion_per_mtok": "0.06"
   },
   "~deepseek/deepseek-flash-latest:tee": {
    "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
@@ -1790,8 +1790,8 @@
   "deepseek/deepseek-v4-pro": {
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.8587",
-   "completion_per_mtok": "1.5217"
+   "prompt_per_mtok": "0.89",
+   "completion_per_mtok": "1.5069"
   },
   "deepseek/deepseek-v4-flash": {
    "name": "DeepSeek: DeepSeek V4 Flash 0423",
@@ -1844,8 +1844,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.0638",
-   "completion_per_mtok": "0.1913"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.225"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -1862,8 +1862,8 @@
   "google/gemma-4-31b-it": {
    "name": "Google: Gemma 4 31B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.2",
-   "completion_per_mtok": "0.4"
+   "prompt_per_mtok": "0.063",
+   "completion_per_mtok": "0.106"
   },
   "google/gemma-4-31b-it:free": {
    "name": "Google: Gemma 4 31B (free)",
@@ -2555,8 +2555,8 @@
   "qwen/qwen3-235b-a22b-2507": {
    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
    "context_length": "262144",
-   "prompt_per_mtok": "0.14",
-   "completion_per_mtok": "0.8"
+   "prompt_per_mtok": "0.09",
+   "completion_per_mtok": "0.55"
   },
   "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
    "name": "Venice: Uncensored",
