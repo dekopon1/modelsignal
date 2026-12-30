@@ -235,8 +235,8 @@
   "amazon/ergo-1.0:batch": {
    "name": "Amazon Ergo (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.496",
-   "completion_per_mtok": "1.451"
+   "prompt_per_mtok": "0.458",
+   "completion_per_mtok": "1.338"
   },
   "amazon/ergo-1.0:tee": {
    "name": "Amazon Ergo (TEE)",
@@ -621,8 +621,8 @@
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.6"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.3"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
@@ -1013,8 +1013,8 @@
   "deepseek/deepseek-v4.1-flash": {
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.05",
-   "completion_per_mtok": "0.24"
+   "prompt_per_mtok": "0.13",
+   "completion_per_mtok": "0.59"
   },
   "deepseek/deepseek-v4.1-flash:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash (batch)",
@@ -1790,8 +1790,8 @@
   "deepseek/deepseek-v4-pro": {
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.9",
-   "completion_per_mtok": "1.7"
+   "prompt_per_mtok": "0.8991",
+   "completion_per_mtok": "1.7982"
   },
   "deepseek/deepseek-v4-flash": {
    "name": "DeepSeek: DeepSeek V4 Flash 0423",
@@ -1862,8 +1862,8 @@
   "google/gemma-4-31b-it": {
    "name": "Google: Gemma 4 31B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.061",
-   "completion_per_mtok": "0.103"
+   "prompt_per_mtok": "0.087",
+   "completion_per_mtok": "0.146"
   },
   "google/gemma-4-31b-it:free": {
    "name": "Google: Gemma 4 31B (free)",
