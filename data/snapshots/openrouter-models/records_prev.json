@@ -139,8 +139,8 @@
   "deepseek/deepseek-v4.1-flash-1214": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.3",
-   "completion_per_mtok": "1.2"
+   "prompt_per_mtok": "0.15",
+   "completion_per_mtok": "0.6"
   },
   "deepseek/deepseek-v4.1-flash-1214:batch": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
@@ -187,8 +187,8 @@
   "qwen/qwen4-35b-a3b": {
    "name": "Qwen: Qwen4 35B A3B",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.06",
-   "completion_per_mtok": "0.36"
+   "prompt_per_mtok": "0.02",
+   "completion_per_mtok": "0.15"
   },
   "qwen/qwen4-35b-a3b:batch": {
    "name": "Qwen: Qwen4 35B A3B (batch)",
@@ -235,8 +235,8 @@
   "amazon/ergo-1.0:batch": {
    "name": "Amazon Ergo (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.486",
-   "completion_per_mtok": "1.421"
+   "prompt_per_mtok": "0.468",
+   "completion_per_mtok": "1.403"
   },
   "amazon/ergo-1.0:tee": {
    "name": "Amazon Ergo (TEE)",
@@ -651,8 +651,8 @@
   "reflection/beam-1.0-501b-a23b": {
    "name": "Reflection: Beam 1.0 501B A23B",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.125",
-   "completion_per_mtok": "0.4"
+   "prompt_per_mtok": "0.26",
+   "completion_per_mtok": "1"
   },
   "prism-ml/ternary-bonsai-2-9b": {
    "name": "PrismML: Ternary Bonsai 2 9B",
@@ -953,8 +953,8 @@
   "~deepseek/deepseek-flash-latest": {
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.3",
-   "completion_per_mtok": "1.2"
+   "prompt_per_mtok": "0.15",
+   "completion_per_mtok": "0.6"
   },
   "~deepseek/deepseek-flash-latest:tee": {
    "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
@@ -1862,8 +1862,8 @@
   "google/gemma-4-31b-it": {
    "name": "Google: Gemma 4 31B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.076",
-   "completion_per_mtok": "0.127"
+   "prompt_per_mtok": "0.059",
+   "completion_per_mtok": "0.098"
   },
   "google/gemma-4-31b-it:free": {
    "name": "Google: Gemma 4 31B (free)",
@@ -2497,18 +2497,6 @@
    "prompt_per_mtok": "15",
    "completion_per_mtok": "75"
   },
-  "mistralai/codestral-2508": {
-   "name": "Mistral: Codestral 2508",
-   "context_length": "256000",
-   "prompt_per_mtok": "0.3",
-   "completion_per_mtok": "0.9"
-  },
-  "mistralai/codestral-2508:batch": {
-   "name": "Mistral: Codestral 2508 (batch)",
-   "context_length": "256000",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.45"
-  },
   "qwen/qwen3-coder-30b-a3b-instruct": {
    "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
    "context_length": "262144",
@@ -2761,12 +2749,6 @@
    "context_length": "127072",
    "prompt_per_mtok": "1",
    "completion_per_mtok": "1"
-  },
-  "microsoft/phi-4": {
-   "name": "Microsoft: Phi 4",
-   "context_length": "16384",
-   "prompt_per_mtok": "0.07",
-   "completion_per_mtok": "0.14"
   },
   "deepseek/deepseek-chat": {
    "name": "DeepSeek: DeepSeek V3",
