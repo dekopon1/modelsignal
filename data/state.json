@@ -2,84 +2,84 @@
  "anthropic-pricing": {
   "hash": "a6696a11d2cbc0ae",
   "last_snapshot": "snapshots/anthropic-pricing/2026-12-22T002930Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:36Z",
+  "last_checked": "2027-01-01T06:45:51Z",
   "last_changed": "2026-12-22T00:29:30Z",
   "first_seen": "2026-08-22T20:02:52Z"
  },
  "anthropic-limits": {
   "hash": "e93b437a24568c4b",
   "last_snapshot": "snapshots/anthropic-limits/2026-12-22T002930Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:36Z",
+  "last_checked": "2027-01-01T06:45:51Z",
   "last_changed": "2026-12-22T00:29:30Z",
   "first_seen": "2026-08-22T20:02:52Z"
  },
  "openrouter-models": {
-  "hash": "66176e7f3bd18932",
-  "last_snapshot": "snapshots/openrouter-models/2026-12-31T233136Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:36Z",
-  "last_changed": "2026-12-31T23:31:36Z",
+  "hash": "cb2644d826f076c3",
+  "last_snapshot": "snapshots/openrouter-models/2027-01-01T064551Z.txt.gz",
+  "last_checked": "2027-01-01T06:45:51Z",
+  "last_changed": "2027-01-01T06:45:51Z",
   "first_seen": "2026-08-22T20:02:52Z"
  },
  "deepseek-pricing": {
-  "hash": "5d84f12c0b8f228b",
-  "last_snapshot": "snapshots/deepseek-pricing/2026-12-29T065938Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:38Z",
+  "hash": "80a4e68b999ef313",
+  "last_snapshot": "snapshots/deepseek-pricing/2027-01-01T064552Z.txt.gz",
+  "last_checked": "2027-01-01T06:45:52Z",
   "last_changed": "2026-12-25T13:39:47Z",
   "first_seen": "2026-08-22T20:02:54Z"
  },
  "mistral-models": {
   "hash": "bc194b8f656543c8",
   "last_snapshot": "snapshots/mistral-models/2026-12-29T195424Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:38Z",
+  "last_checked": "2027-01-01T06:45:52Z",
   "last_changed": "2026-12-11T09:12:15Z",
   "first_seen": "2026-08-22T20:02:54Z"
  },
  "google-gemini-pricing": {
-  "hash": "6013edf16662d255",
-  "last_snapshot": "snapshots/google-gemini-pricing/2026-12-31T233138Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:38Z",
+  "hash": "85d69a23770eca63",
+  "last_snapshot": "snapshots/google-gemini-pricing/2027-01-01T064552Z.txt.gz",
+  "last_checked": "2027-01-01T06:45:52Z",
   "last_changed": "2026-11-03T00:55:26Z",
   "first_seen": "2026-08-22T20:02:55Z"
  },
  "github-copilot-plans": {
-  "hash": "cc8cc18d8ff7b1a0",
-  "last_snapshot": "snapshots/github-copilot-plans/2026-12-31T233139Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:39Z",
+  "hash": "ab0575d08a3eef8f",
+  "last_snapshot": "snapshots/github-copilot-plans/2027-01-01T064552Z.txt.gz",
+  "last_checked": "2027-01-01T06:45:53Z",
   "last_changed": "2026-10-28T22:31:50Z",
   "first_seen": "2026-08-22T20:02:55Z"
  },
  "github-copilot-premium": {
-  "hash": "bbf7dd1cc2bb6c03",
-  "last_snapshot": "snapshots/github-copilot-premium/2026-12-31T233139Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:39Z",
+  "hash": "b5240a7ce2e46991",
+  "last_snapshot": "snapshots/github-copilot-premium/2027-01-01T064553Z.txt.gz",
+  "last_checked": "2027-01-01T06:45:53Z",
   "last_changed": "2026-08-31T22:48:41Z",
   "first_seen": "2026-08-22T20:02:56Z"
  },
  "anthropic-changelog": {
   "hash": "dd24702474fbc498",
   "last_snapshot": "snapshots/anthropic-changelog/2026-12-23T055529Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:40Z",
+  "last_checked": "2027-01-01T06:45:53Z",
   "last_changed": "2026-12-22T23:00:16Z",
   "first_seen": "2026-08-22T20:02:56Z"
  },
  "github-changelog-rss": {
   "hash": "41cd8c918e5190b4",
   "last_snapshot": "snapshots/github-changelog-rss/2026-12-26T214524Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:40Z",
+  "last_checked": "2027-01-01T06:45:53Z",
   "last_changed": "2026-12-26T21:45:24Z",
   "first_seen": "2026-08-22T20:02:56Z"
  },
  "openai-news-rss": {
-  "hash": "147365e49b4e3cff",
-  "last_snapshot": "snapshots/openai-news-rss/2026-12-31T233140Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:40Z",
+  "hash": "355e0dcfd9e2d4e7",
+  "last_snapshot": "snapshots/openai-news-rss/2027-01-01T064553Z.txt.gz",
+  "last_checked": "2027-01-01T06:45:53Z",
   "last_changed": "2026-12-24T05:58:26Z",
   "first_seen": "2026-08-22T20:02:57Z"
  },
  "gemini-release-notes": {
-  "hash": "15299a930e1f1765",
-  "last_snapshot": "snapshots/gemini-release-notes/2026-12-31T233141Z.txt.gz",
-  "last_checked": "2026-12-31T23:31:41Z",
+  "hash": "36540f9c8a84f30d",
+  "last_snapshot": "snapshots/gemini-release-notes/2027-01-01T064554Z.txt.gz",
+  "last_checked": "2027-01-01T06:45:54Z",
   "last_changed": "2026-10-30T12:49:24Z",
   "first_seen": "2026-08-22T20:02:57Z"
  }
