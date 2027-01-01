@@ -1,5 +1,11 @@
 {
  "models": {
+  "river/river-1-base": {
+   "name": "River: River-1 Base",
+   "context_length": "1048576",
+   "prompt_per_mtok": "1",
+   "completion_per_mtok": "5"
+  },
   "moonshotai/kimi-k3.2-flash": {
    "name": "MoonshotAI: Kimi K3.2 Flash",
    "context_length": "1048576",
@@ -102,14 +108,14 @@
   "mistralai/mistral-5-flash": {
    "name": "Mistral: Mistral 5 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.084",
-   "completion_per_mtok": "0.24"
+   "prompt_per_mtok": "0.168",
+   "completion_per_mtok": "0.48"
   },
   "mistralai/mistral-5-nano": {
    "name": "Mistral: Mistral 5 Nano",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.042",
-   "completion_per_mtok": "0.12"
+   "prompt_per_mtok": "0.084",
+   "completion_per_mtok": "0.24"
   },
   "nex-agi/nex-ic": {
    "name": "Nex AGI: Nex-IC",
@@ -627,8 +633,8 @@
   "minimax/minimax-m3.1-flash": {
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.15",
-   "completion_per_mtok": "0.6"
+   "prompt_per_mtok": "0.075",
+   "completion_per_mtok": "0.3"
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
@@ -1073,16 +1079,16 @@
   "google/gemini-3.8-flash": {
    "name": "Google: Gemini 3.8 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.825",
-   "completion_per_mtok": "4.125",
-   "image_per_mtok": "0.825"
+   "prompt_per_mtok": "1.65",
+   "completion_per_mtok": "8.25",
+   "image_per_mtok": "1.65"
   },
   "google/gemini-3.8-flash:batch": {
    "name": "Google: Gemini 3.8 Flash (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.375",
-   "completion_per_mtok": "1.875",
-   "image_per_mtok": "0.375"
+   "prompt_per_mtok": "0.75",
+   "completion_per_mtok": "3.75",
+   "image_per_mtok": "0.75"
   },
   "anthropic/claude-fable-5.1": {
    "name": "Anthropic: Claude Fable 5.1",
@@ -1225,16 +1231,16 @@
   "google/gemini-3.7-flash": {
    "name": "Google: Gemini 3.7 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.75",
-   "completion_per_mtok": "3.75",
-   "image_per_mtok": "0.75"
+   "prompt_per_mtok": "1.5",
+   "completion_per_mtok": "7.5",
+   "image_per_mtok": "1.5"
   },
   "google/gemini-3.7-flash:batch": {
    "name": "Google: Gemini 3.7 Flash (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.375",
-   "completion_per_mtok": "1.875",
-   "image_per_mtok": "0.375"
+   "prompt_per_mtok": "0.75",
+   "completion_per_mtok": "3.75",
+   "image_per_mtok": "0.75"
   },
   "bytedance-seed/seed-2-1-turbo": {
    "name": "ByteDance Seed: Seed 2.1 Turbo",
@@ -1353,16 +1359,16 @@
   "google/gemini-3.6-flash": {
    "name": "Google: Gemini 3.6 Flash",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.75",
-   "completion_per_mtok": "3.75",
-   "image_per_mtok": "0.75"
+   "prompt_per_mtok": "1.5",
+   "completion_per_mtok": "7.5",
+   "image_per_mtok": "1.5"
   },
   "google/gemini-3.6-flash:batch": {
    "name": "Google: Gemini 3.6 Flash (batch)",
    "context_length": "1048576",
-   "prompt_per_mtok": "0.375",
-   "completion_per_mtok": "1.875",
-   "image_per_mtok": "0.375"
+   "prompt_per_mtok": "0.75",
+   "completion_per_mtok": "3.75",
+   "image_per_mtok": "0.75"
   },
   "google/gemini-3.5-flash-lite": {
    "name": "Google: Gemini 3.5 Flash Lite",
@@ -1850,8 +1856,8 @@
   "google/gemma-4-26b-a4b-it": {
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": "262144",
-   "prompt_per_mtok": "0.0329",
-   "completion_per_mtok": "0.1206"
+   "prompt_per_mtok": "0.0455",
+   "completion_per_mtok": "0.221"
   },
   "google/gemma-4-26b-a4b-it:free": {
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -1868,8 +1874,8 @@
   "google/gemma-4-31b-it": {
    "name": "Google: Gemma 4 31B",
    "context_length": "262144",
-   "prompt_per_mtok": "0.079",
-   "completion_per_mtok": "0.132"
+   "prompt_per_mtok": "0.041",
+   "completion_per_mtok": "0.069"
   },
   "google/gemma-4-31b-it:free": {
    "name": "Google: Gemma 4 31B (free)",
@@ -2855,8 +2861,8 @@
   "meta-llama/llama-3.1-8b-instruct": {
    "name": "Meta: Llama 3.1 8B Instruct",
    "context_length": "131072",
-   "prompt_per_mtok": "0.05",
-   "completion_per_mtok": "0.08"
+   "prompt_per_mtok": "0.02",
+   "completion_per_mtok": "0.04"
   },
   "mistralai/mistral-nemo": {
    "name": "Mistral: Mistral Nemo",
